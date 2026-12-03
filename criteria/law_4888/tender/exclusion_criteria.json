@@ -864,3 +864,18 @@
             "title": "Субʼєкт господарювання, спроможності якого залучаються до виконання робіт та послуг не має підстав, визначених у частинах першій та другій статті 21 Закону України від 27.05.2026 № 4888-IX \"Про публічні закупівлі\"",
             "title_en": "The economic operator whose capacities are relied upon for the performance of works and services is not subject to the grounds specified in Parts 1 and 2 of Article 21 of the Law of Ukraine No. 4888-IX of 27 May 2026 \"On Public Procurement\"",
             "dataType": "boolean",
+            "expectedValue": true,
+            "eligibleEvidences": [
+              {
+                "title": "",
+                "title_en": "",
+                "type": "document"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+
