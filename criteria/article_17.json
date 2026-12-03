@@ -79,7 +79,7 @@
             "expectedValue": true,
             "eligibleEvidences": [
               {
-                "title": "",
+                "title": "Довідка з НАЗК",
                 "type": "statement"
               }
             ]
@@ -624,7 +624,7 @@
             "expectedValue": true,
             "eligibleEvidences": [
               {
-                "title": "",
+                "title": "Довідка з ЄДР",
                 "type": "statement"
               }
             ]
