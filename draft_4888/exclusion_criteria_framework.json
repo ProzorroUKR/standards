@@ -94,8 +94,8 @@
             "expectedValue": true,
             "eligibleEvidences": [
               {
-                "title": "",
-                "title_en": "",
+                "title": "Довідка з НАЗК",
+                "title_en": "Certificate from the NAPC",
                 "type": "statement"
               }
             ]
@@ -388,8 +388,8 @@
             "expectedValue": true,
             "eligibleEvidences": [
               {
-                "title": "",
-                "title_en": "",
+                "title": "Витяг з ЄДР",
+                "title_en": "Extract from the USR",
                 "type": "statement"
               }
             ]
