@@ -624,7 +624,7 @@
             "expectedValue": true,
             "eligibleEvidences": [
               {
-                "title": "Довідка з ЄДР",
+                "title": "Витяг з ЄДР",
                 "type": "statement"
               }
             ]
