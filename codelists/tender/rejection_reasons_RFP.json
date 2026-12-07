@@ -1,0 +1,74 @@
+{
+  "REJECTION.SELECTION.REQUIREMENTS_MISMATCH": {
+    "title": "Невідповідність кваліфікаційним критеріям",
+    "title_en": "Non-compliance with qualification criteria",
+    "description": "Учасник не відповідає кваліфікаційним критеріям",
+    "description_en": "The bidder does not meet the qualification criteria",
+    "type": "tenderer",
+    "scheme": "ORGANIZER_RULES",
+    "legislation": []
+  },
+  "REJECTION.EXCLUSION.REQUIREMENTS_MISMATCH": {
+    "title": "Підстави для відмови в участі",
+    "title_en": "Grounds for refusing participation",
+    "description": "Наявні підстави для відмови в участі",
+    "description_en": "The bidder is subject to one or more of the grounds for refusing participation in the procurement",
+    "type": "tenderer",
+    "scheme": "ORGANIZER_RULES",
+    "legislation": []
+  },
+  "REJECTION.OTHER.REQUIREMENTS_VIOLATION": {
+    "title": "Невідповідність вимогам оголошення або тендерної документації",
+    "title_en": "Non-compliance with notice or tender documentation requirements",
+    "description": "Тендерна пропозиція не відповідає вимогам оголошення про закупівлю та/або тендерної документації",
+    "description_en": "The bid does not comply with the requirements of the procurement notice and/or the tender documentation",
+    "type": "tenderer",
+    "scheme": "ORGANIZER_RULES",
+    "legislation": []
+  },
+  "REJECTION.OTHER.MISSING_BID_GUARANTEE": {
+    "title": "Відсутнє забезпечення тендерної пропозиції",
+    "title_en": "Missing bid security",
+    "description": "Учасником не надано забезпечення тендерної пропозиції",
+    "description_en": "The bidder has failed to provide bid security",
+    "type": "tenderer",
+    "scheme": "ORGANIZER_RULES",
+    "legislation": []
+  },
+  "REJECTION.OTHER.TECHNICAL_SPECIFICATION_MISMATCH": {
+    "title": "Невідповідність технічній специфікації або вимогам до предмета закупівлі",
+    "title_en": "Technical specification or subject matter non-compliance",
+    "description": "Тендерна пропозиція учасника не відповідає вимогам технічної специфікації та/або іншим вимогам до предмету закупівлі",
+    "description_en": "The bid does not comply with the requirements of the technical specification and/or other requirements relating to the subject matter of the procurement",
+    "type": "tenderer",
+    "scheme": "ORGANIZER_RULES",
+    "legislation": []
+  },
+  "REJECTION.OTHER.ORGANIZER_RULES": {
+    "title": "Інші підстави за правилами організатора або партнера з розвитку",
+    "title_en": "Other grounds under contracting authority or development partner rules",
+    "description": "Наявні інші підстави для відхилення учасника та/або його тендерної пропозиції відповідно до правил організатора закупівлі/партнера з розвитку",
+    "description_en": "Other grounds for rejection of the bidder and/or its bid are applicable under the rules of the contracting authority/development partner",
+    "type": "tenderer",
+    "scheme": "ORGANIZER_RULES",
+    "legislation": []
+  },
+  "REJECTION.OTHER.REFUSAL_TO_SIGN_CONTRACT": {
+    "title": "Відмова від підписання або непідписання договору",
+    "title_en": "Refusal or failure to sign the contract",
+    "description": "Переможець відмовився від укладання договору",
+    "description_en": "The winner refused or failed to sign the contract",
+    "type": "winner",
+    "scheme": "ORGANIZER_RULES",
+    "legislation": []
+  },
+  "REJECTION.OTHER.ORGANIZER_RULES_WINNER": {
+    "title": "Інші підстави для переможця за правилами організатора або партнера з розвитку",
+    "title_en": "Other grounds for winner under contracting authority or development partner rules",
+    "description": "Наявні інші підстави для відхилення переможця відповідно до правил організатора закупівлі/партнера з розвитку",
+    "description_en": "Other grounds for rejection of winner are applicable under the rules of the contracting authority/development partner",
+    "type": "winner",
+    "scheme": "ORGANIZER_RULES",
+    "legislation": []
+  }
+}
