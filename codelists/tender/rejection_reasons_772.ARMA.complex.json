@@ -1,0 +1,660 @@
+{
+  "REJECTION.ARMA.NO_PROVED_EXPERIENCE": {
+    "title": "Відсутність підтвердженого",
+    "title_en": "Lack of confirmed experience",
+    "description": "Учасник не має підтвердженого досвіду здійснення діяльності, визначеної абзацом другим частини шостої цієї статті, протягом щонайменше трьох років, що передують року подання документів для участі у попередній кваліфікації.",
+    "description_en": "The participant has no confirmed experience in carrying out the activities defined in the second paragraph of part six of this article for at least three years preceding the year of submission of documents for participation in pre-qualification.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n906"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 1 частини 7 статті 21(3)",
+        "article_en": "Clause 1 of part 7 of article 21(3)"
+      },
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.RELATED_TO_ARRESTED_ASSET_OWNER": {
+    "title": "Пов’язаність із власником арештованого активу або фігурантом справи",
+    "title_en": "Related to the seized asset owner or case defendant",
+    "description": "Учасник є особою, пов’язаною з власником арештованого активу, підозрюваним, обвинуваченим у відповідному кримінальному провадженні, відповідачем у справі про визнання необґрунтованими активів та їх стягнення в дохід держави (пов’язаною особою); суб’єкт господарювання здійснює виробництво, постачання, продаж товарів чи послуг, які є взаємозамінними із товарами чи послугами суб’єкта господарювання, активи якого передаються в управління; та/або для здійснює господарську діяльность використовуючи аналогічну сировину, основні засоби виробництва, що й суб’єкт господарювання, активи якого передаються в управління; та/або має залежні у ціноутворенні від суб’єктів господарювання, активи яких передаються в управління.",
+    "description_en": "The participant is a person related to the owner of the seized asset, a suspect, an accused in the relevant criminal proceedings, a defendant in a case on recognizing assets as unjustified and recovering them into the state revenue (related person); the economic operator carries out the production, supply, or sale of goods or services that are interchangeable with the goods or services of the economic operator whose assets are being transferred for management; and/or carries out economic activities using similar raw materials and core production assets as the economic operator whose assets are being transferred for management; and/or is dependent in pricing on the economic operators whose assets are being transferred for management.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n906"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 2 частини 7 статті 21(3)",
+        "article_en": "Clause 2 of part 7 of article 21(3)"
+      },
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 3 частини 5 статті 21(4)",
+        "article_en": "Paragraph 3 of part 5 of article 21(4)"
+      },
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 4 частини 5 статті 21(4)",
+        "article_en": "Paragraph 4 of part 5 of article 21(4)"
+      },
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 5 частини 5 статті 21(4)",
+        "article_en": "Paragraph 5 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.BENEFICIARY_FROM_AGGRESSOR_STATE": {
+    "title": "Кінцевий бенефіціар або засновник з держави-агресора",
+    "title_en": "Ultimate beneficial owner or founder from an aggressor state",
+    "description": "Учасник є кінцевим бенефіціарним власником та перебуває у складі засновників (учасників) або структурі власності юридичної особи фізичних або юридичних осіб, місцем проживання (розташування) або реєстрації яких є держава, визнана Верховною Радою України державою-агресором.",
+    "description_en": "The participant is the ultimate beneficial owner and is part of the founders (participants) or ownership structure of a legal entity of physical or legal entities whose place of residence (location) or registration is a state recognized by the Verkhovna Rada of Ukraine as an aggressor state.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n906"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 3 частини 7 статті 21(3)",
+        "article_en": "Clause 3 of part 7 of article 21(3)"
+      },
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.REGISTERED_IN_AGGRESSOR_STATE": {
+    "title": "Реєстрація в державі-агресорі або юрисдикції з ризиками відмивання доходів",
+    "title_en": "Registration in an aggressor state or high-risk AML jurisdiction",
+    "description": "Учасник має місце реєстрації чи місцезнаходження в державі, визнаній Верховною Радою України державою-агресором, та/або в державі (юрисдикції), що не виконує чи неналежним чином виконує рекомендації міжнародних, міжурядових організацій, задіяних у сфері боротьби з легалізацією (відмиванням) доходів, одержаних злочинним шляхом, фінансуванням тероризму чи фінансуванням розповсюдження зброї масового знищення.",
+    "description_en": "The participant has a place of registration or location in a state recognized by the Verkhovna Rada of Ukraine as an aggressor state, and/or in a state (jurisdiction) that does not fulfill or improperly fulfills the recommendations of international, intergovernmental organizations involved in the fight against the legalization (laundering) of proceeds from crime, terrorist financing or the financing of the proliferation of weapons of mass destruction.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n906"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 4 частини 7 статті 21(3)",
+        "article_en": "Clause 4 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.SHARE_IN_AGGRESSOR_STATE": {
+    "title": "Володіння часткою або підрозділом у державі-агресорі",
+    "title_en": "Ownership of a share or subdivision in an aggressor state",
+    "description": "Учасник володіє прямо та/або опосередковано, самостійно чи спільно з іншими особами часткою в юридичній особі, яка зареєстрована чи є податковим резидентом або місцезнаходженням якої є держава, визнана Верховною Радою України державою-агресором, та/або має відокремлений підрозділ у державі, визнаній Верховною Радою України державою-агресором.",
+    "description_en": "The participant owns directly and/or indirectly, alone or jointly with other persons, a share in a legal entity registered or a tax resident or located in a state recognized by the Verkhovna Rada of Ukraine as an aggressor state, and/or has a separate subdivision in a state recognized by the Verkhovna Rada of Ukraine as an aggressor state.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n906"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 5 частини 7 статті 21(3)",
+        "article_en": "Clause 5 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.UKRAINE_SANCTIONS": {
+    "title": "Застосування українських санкцій",
+    "title_en": "Subject to Ukrainian sanctions",
+    "description": "Учасник та/або кінцевий бенефіціарний власник учасника є особою, до якої застосовано санкції згідно із Законом України \"Про санкції\".",
+    "description_en": "The participant and/or the ultimate beneficial owner of the participant is a person subjected to sanctions according to the Law of Ukraine \"On Sanctions\".",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n906"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 6 частини 7 статті 21(3)",
+        "article_en": "Clause 6 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.INTERNATIONAL_SANCTIONS": {
+    "title": "Застосування українських або міжнародних санкцій",
+    "title_en": "Subject to Ukrainian or international sanctions",
+    "description": "Учасник є особою, до якої Україною, іноземними державами (крім держав, визнаних Верховною Радою України державами-агресорами), міждержавними об’єднаннями або міжнародними організаціями застосовані санкції.",
+    "description_en": "The participant is a person subjected to sanctions by Ukraine, foreign states (except for states recognized by the Verkhovna Rada of Ukraine as aggressor states), interstate associations, or international organizations.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n906"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 7 частини 7 статті 21(3)",
+        "article_en": "Clause 7 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.TERRORIST_LIST": {
+    "title": "Терористична діяльність",
+    "title_en": "Terrorist activities",
+    "description": "Учасник включений до переліку осіб, пов’язаних з провадженням терористичної діяльності.",
+    "description_en": "The participant is included in the list of persons associated with carrying out terrorist activities.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n906"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 8 частини 7 статті 21(3)",
+        "article_en": "Clause 8 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.CORRUPTION_OFFENSE": {
+    "title": "Корупційні або корисливі правопорушення",
+    "title_en": "Corruption or mercenary offenses",
+    "description": "Службову (посадову) особу учасника було притягнуто згідно із законом до відповідальності за вчинення корупційного правопорушення або правопорушення, пов’язаного з корупцією, кримінального правопорушення, пов’язаного із легалізацією доходів, отриманих злочинним шляхом, та/або вчиненого з корисливих мотивів (крім випадків, якщо судимість за таке кримінальне правопорушення знято або погашено в установленому законом порядку).",
+    "description_en": "An official of the participant was brought to responsibility according to the law for committing a corruption offense or a corruption-related offense, a criminal offense related to the legalization of proceeds from crime, and/or committed for mercenary motives (except when the criminal record for such an offense is removed or expunged in accordance with the law).",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n915"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 9 частини 7 статті 21(3)",
+        "article_en": "Clause 9 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.ANTICOMPETITIVE_ACTIONS": {
+    "title": "Cпотворення результатів торгів",
+    "title_en": "Distorting bidding results",
+    "description": "Учасник протягом останніх трьох років притягався до відповідальності за порушення, передбачене пунктом 4 частини другої статті 6, пунктом 1 статті 50 Закону України \"Про захист економічної конкуренції\", у вигляді вчинення антиконкурентних узгоджених дій, що стосуються спотворення результатів торгів, аукціонів, конкурсів, тендерів.",
+    "description_en": "Within the last three years, the participant was brought to responsibility for a violation provided for in paragraph 4 of part two of Article 6, paragraph 1 of Article 50 of the Law of Ukraine \"On the Protection of Economic Competition\" in the form of committing anticompetitive concerted actions regarding the distortion of the results of bidding, auctions, competitions, tenders.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n915"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 10 частини 7 статті 21(3)",
+        "article_en": "Clause 10 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.TAX_DEBTS": {
+    "title": "Наявність заборгованості",
+    "title_en": "Presence of debts",
+    "description": "Учасник має заборгованість із сплати податків і зборів (обов’язкових платежів), загальна сума якої дорівнює або перевищує 100 розмірів мінімальної місячної заробітної плати, встановленої законодавством України на день подання документів, або еквівалент цієї суми в іноземній валюті.",
+    "description_en": "The participant has debts in the payment of taxes and fees (mandatory payments), the total amount of which equals or exceeds 100 minimum monthly wages established by the legislation of Ukraine on the day of submission of documents, or the equivalent of this amount in foreign currency.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n915"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 11 частини 7 статті 21(3)",
+        "article_en": "Clause 11 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.BANKRUPTCY": {
+    "title": "Банкрутство",
+    "title_en": "Bankruptcy",
+    "description": "Учасник визнаний у встановленому законом порядку банкрутом і стосовно нього відкрито ліквідаційну процедуру.",
+    "description_en": "The participant has been declared bankrupt in the manner prescribed by law, and a liquidation procedure has been initiated against them.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName_uk": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n915"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article_uk": "Пункт 12 частини 7 статті 21(3)",
+        "article_en": "Clause 12 of part 7 of article 21(3)"
+      },      
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 5 статті 21(4)",
+        "article_en": "Paragraph 1 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.DOES_NOT_MEET_REQUIREMENTS": {
+    "title": "Невідповідність кваліфікаційним вимогам",
+    "title_en": "Non-compliance with qualification requirements",
+    "description": "Учасник за результатами розгляду поданих документів для підтвердження відповідності кваліфікаційним вимогам визнаний таким, що не відповідає кваліфікаційним вимогам. За рішенням Комісії з визначення управителя складних активів можуть встановлюватися додаткові кваліфікаційні вимоги тільки щодо наявності в учасників досвіду, матеріально-технічної бази, дозволів, ліцензій, сертифікатів, необхідних для здійснення управління конкретним активом.",
+    "description_en": "The participant, based on the results of the review of the submitted documents for confirming compliance with qualification requirements, is recognized as not meeting the qualification requirements. By decision of the Commission for determining the manager of complex assets, additional qualification requirements may be established solely regarding the participants' possession of the experience, material and technical facilities, permits, licenses, and certificates necessary for the management of the specific asset.",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 6 частини 5 статті 21(4)",
+        "article_en": "Paragraph 6 of part 5 of article 21(4)"
+      },
+      {
+        "version": "2026-04-11",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "167-2026-п",
+          "legalName": "Порядок проведення відбору управителя складного активу (активів)",
+          "legalName_en": "Procedure for Conducting the Selection of a Manager of a Complex Asset (Assets)",
+          "uri": "https://zakon.rada.gov.ua/laws/show/167-2026-%D0%BF#n95"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 3 пункту 25",
+        "article_en": "Paragraph 3 of clause 25"
+      }
+    ]
+  },
+  "REJECTION.ARMA.ABNORMALLY_LOW_PRICE_UNJUSTIFIED": {
+    "title": "Неналежне обґрунтування аномально низької пропозиції",
+    "title_en": "Improper justification for abnormally low price",
+    "description": "Учасником не надано обґрунтування аномально низької пропозиції або надане обґрунтування неналежне",
+    "description_en": "The participant did not provide justification for the abnormally low price or the provided justification is improper",
+    "type": "tenderer",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n1022"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 3 частини 14 статті 21(4)",
+        "article_en": "Paragraph 3 of part 14 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.WRITTEN_REFUSAL_TO_SIGN": {
+    "title": "Відмова від підписання договору",
+    "title_en": "Refusal to sign the contract",
+    "description": "Переможець надав письмову відмову від підписання договору.",
+    "description_en": "The winner provided a written refusal to sign the contract.",
+    "type": "winner",
+    "legislation": [
+
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n1031"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 1 частини 16 статті 21(4)",
+        "article_en": "Paragraph 1 of part 16 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.NO_CONTRACT_SIGN": {
+    "title": "Непідписання договору у встановлений строк",
+    "title_en": "Failure to sign the contract within the period",
+    "description": "Переможець не підписав договір протягом 5 робочих днів після складення протоколу аукціону.",
+    "description_en": "The winner did not sign the contract within 5 working days after the auction protocol was drawn up.",
+    "type": "winner",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "scheme": "LAW772",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n1031"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 2 частини 16 статті 21(4)",
+        "article_en": "Paragraph 2 of part 16 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.NO_BUSINESS_ENTITY_STATUS": {
+    "title": "Відсутність статусу суб'єкта підприємницької діяльності",
+    "title_en": "Lack of business entity status",
+    "description": "Учасник не є суб'єктом підприємницької діяльності, який зареєстрований в установленому законом порядку",
+    "description_en": "The bidder is not a business entity registered in the manner prescribed by law",
+    "type": "tenderer",
+    "scheme": "LAW772",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n993"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Частина 3 статті 21(4)",
+        "article_en": "Part 3 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.DISQUALIFICATION_GROUNDS": {
+    "title": "Виявлення підстав для дискваліфікації",
+    "title_en": "Identification of grounds for disqualification",
+    "description": "Виявлено підстави для дискваліфікації учасника, передбачені Законом про АРМА",
+    "description_en": "Grounds for disqualification of the bidder provided for by the Law on ARMA have been identified",
+    "type": "tenderer",
+    "scheme": "LAW772",
+    "legislation": [
+      {
+        "version": "2026-04-10",
+        "identifier": {
+          "id": "167-2026-п",
+          "legalName": "Порядок проведення аукціону з визначення управителя складного активу (активів)",
+          "legalName_en": "Procedure for Conducting an Auction to Select a Manager of a Complex Asset (Assets)",
+          "uri": "https://zakon.rada.gov.ua/laws/show/167-2026-%D0%BF#n137"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Підпункт 2 пункту 11",
+        "article_en": "Subclause 2 of clause 11"
+      }
+    ]
+  },
+  "REJECTION.ARMA.COMPETITION_OR_DEPENDENCE": {
+    "title": "Конкуренція або залежність від суб'єкта активу",
+    "title_en": "Competition or dependence on asset entity",
+    "description": "Учасник є суб'єктом господарювання, який здійснює виробництво, постачання, продаж товарів чи послуг, які є взаємозамінними із товарами чи послугами суб'єкта господарювання, активи якого передаються в управління ТА/АБО для здійснення господарської діяльності використовує аналогічну сировину, основні засоби виробництва, що й суб'єкт господарювання, активи якого передаються в управління ТА/АБО залежний у ціноутворенні від суб'єктів господарювання, активи яких передаються в управління",
+    "description_en": "The bidder is an economic operator that manufactures, supplies, or sells goods or services interchangeable with the goods or services of the economic operator whose assets are transferred into management, AND/OR uses similar raw materials or fixed production assets in its business activities as the economic operator whose assets are transferred into management, AND/OR is dependent in pricing on the economic operators whose assets are transferred into management",
+    "type": "tenderer",
+    "scheme": "LAW772",
+    "legislation": [
+      {
+        "version": "2026-01-31",
+        "identifier": {
+          "id": "772-VIII",
+          "legalName": "Закон України \"Про Національне агентство України з питань виявлення, розшуку та управління активами, одержаними від корупційних та інших злочинів\"",
+          "legalName_en": "Law of Ukraine \"On the National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/772-19#n996"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 2 частини 5 статті 21(4)",
+        "article_en": "Paragraph 2 of part 5 of article 21(4)"
+      }
+    ]
+  },
+  "REJECTION.ARMA.24_HOURS": {
+    "title": "Неусунення невідповідностей за 24 години",
+    "title_en": "Failure to remedy non-conformities (24h)",
+    "description": "Учасник не виправив невідповідності в інформації та/або документах, поданих ним для процедури відбору учасників, шляхом завантаження через електронну систему закупівель уточнених або нових документів протягом 24 годин з моменту розміщення Комісією з визначення управителя складних активів в електронній системі закупівель повідомлення з вимогою про усунення таких невідповідностей",
+    "description_en": "The bidder failed to remedy non-conformities in the information and/or documents submitted for the participant selection procedure by uploading revised or new documents through the electronic procurement system within 24 hours from the moment the Commission for Selecting a Manager of Complex Assets published a notice requiring the elimination of such non-conformities in the electronic procurement system",
+    "type": "tenderer",
+    "scheme": "LAW772",
+    "legislation": [
+      {
+        "version": "2026-04-11",
+        "identifier": {
+          "id": "167-2026-п",
+          "legalName": "Порядок проведення відбору управителя складного активу (активів)",
+          "legalName_en": "Procedure for Conducting the Selection of a Manager of a Complex Asset (Assets)",
+          "uri": "https://zakon.rada.gov.ua/laws/show/167-2026-%D0%BF#n92"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 24",
+        "article_en": "Clause 24"
+      }
+    ]
+  },
+  "REJECTION.ARMA.FALSE_INFORMATION": {
+    "title": "Недостовірна інформація в документах",
+    "title_en": "False information in documents",
+    "description": "Учасник зазначив у документах недостовірну інформацію, яка є суттєвою для визначення управителя складного активу (активів), що виявлено Комісією з визначення управителя складних активів під час розгляду документів",
+    "description_en": "The bidder included false information in the documents that is material for selecting a manager of a complex asset (assets), which was identified by the Commission for Selecting a Manager of Complex Assets during the review of documents",
+    "type": "tenderer",
+    "scheme": "LAW772",
+    "legislation": [
+      {
+        "version": "2026-04-11",
+        "identifier": {
+          "id": "167-2026-п",
+          "legalName": "Порядок проведення відбору управителя складного активу (активів)",
+          "legalName_en": "Procedure for Conducting the Selection of a Manager of a Complex Asset (Assets)",
+          "uri": "https://zakon.rada.gov.ua/laws/show/167-2026-%D0%BF#n94"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 2 пункту 25",
+        "article_en": "Paragraph 2 of clause 25"
+      }
+    ]
+  }
+}
