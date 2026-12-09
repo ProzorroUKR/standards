@@ -12,7 +12,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Підпункт «а» пункту 1 частини 5 статті 56",
-      "article_en": "Item a, Clause 1, Part 5, Article 56"
+      "article_en": "Item a of Clause 1 of Part 5 of Article 56"
     }
   },
   "volumeCuts": {
@@ -28,7 +28,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Абзац другий підпункту «б» пункту 1 частини 5 статті 56",
-      "article_en": "Paragraph 2, Item b, Clause 1, Part 5, Article 56"
+      "article_en": "Paragraph 2 of Item b of Clause 1 of Part 5 of Article 56"
     }
   },
   "fiscalYearExtension": {
@@ -44,7 +44,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Абзац третій підпункту «б» пункту 1 частини 5 статті 56",
-      "article_en": "Paragraph 3, Item b, Clause 1, Part 5, Article 56"
+      "article_en": "Paragraph 3 of Item b of Clause 1 of Part 5 of Article 56"
     }
   },
   "durationExtension": {
@@ -60,7 +60,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Абзац четвертий підпункту «б» пункту 1 частини 5 статті 56",
-      "article_en": "Paragraph 4, Item b, Clause 1, Part 5, Article 56"
+      "article_en": "Paragraph 4 of Item b of Clause 1 of Part 5 of Article 56"
     }
   },
   "additionalPurchase": {
@@ -76,7 +76,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Пункт 2 частини 5 статті 56",
-      "article_en": "Clause 2, Part 5, Article 56"
+      "article_en": "Clause 2 of Part 5 of Article 56"
     }
   },
   "forceMajeure": {
@@ -92,7 +92,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Пункт 3 частини 5 статті 56",
-      "article_en": "Clause 3, Part 5, Article 56"
+      "article_en": "Clause 3 of Part 5 of Article 56"
     }
   },
   "supplierTransfer": {
@@ -108,7 +108,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Пункт 4 частини 5 статті 56",
-      "article_en": "Clause 4, Part 5, Article 56"
+      "article_en": "Clause 4 of Part 5 of Article 56"
     }
   },
   "itemPriceChange": {
@@ -124,7 +124,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Пункт 5 частини 5 статті 56",
-      "article_en": "Clause 5, Part 5, Article 56"
+      "article_en": "Clause 5 of Part 5 of Article 56"
     }
   },
   "nonEssentialTerm": {
@@ -140,7 +140,7 @@
       },
       "type": "NATIONAL_LEGISLATION",
       "article": "Пункт 6 частини 5 статті 56",
-      "article_en": "Clause 6, Part 5, Article 56"
+      "article_en": "Clause 6 of Part 5 of Article 56"
     }
   }
 }
