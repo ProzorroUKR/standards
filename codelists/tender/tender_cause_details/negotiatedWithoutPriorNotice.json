@@ -4,8 +4,8 @@
     "title_en": "Open bidding or bidding with limited participation was cancelled, including partially (by lot), due to failure to submit any tender offer",
     "archive": false,
     "accelerated": [
-      false,
-      true
+      true,
+      false
     ],
     "legislation": [
       {
@@ -18,8 +18,8 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1499"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 1 частини 1 статті 51",
-        "article_en": "Clause 1 part 1 article 51"
+        "article": "Пункт 1 частини 2 статті 51",
+        "article_en": "Clause 1 of part 2 of article 51"
       }
     ]
   },
@@ -41,8 +41,8 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1503"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Абзац 2 пункту 2 частини 1 статті 51",
-        "article_en": "Paragraph 2 sub-clause 2 part 1 article 51"
+        "article": "Абзац 2 пункту 2 частини 2 статті 51",
+        "article_en": "Paragraph 2 of clause 2 of part 2 of article 51"
       }
     ]
   },
@@ -51,8 +51,8 @@
     "title_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: absence of competition for technical reasons, which must be documented by the procuring entity",
     "archive": false,
     "accelerated": [
-      false,
-      true
+      true,
+      false
     ],
     "legislation": [
       {
@@ -65,18 +65,18 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1504"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Абзац 3 пункту 2 частини 1 статті 51",
-        "article_en": "Paragraph 3 sub-clause 2 part 1 article 51"
+        "article": "Абзац 3 пункту 2 частини 2 статті 51",
+        "article_en": "Paragraph 3 of clause 2 of part 2 of article 51"
       }
     ]
   },
   "intProperty": {
     "title": "Товар (товари), роботи та/або послуга (послуги) можуть бути виконані, поставлені та/або надані виключно певним суб’єктом господарювання за наявності однієї з таких підстав: предметом публічних закупівель є товар (товари), роботи та/або послуги (послуга), що містять об’єкти права інтелектуальної власності",
-    "title_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: the subject of public procurement contains objects of intellectual property rights",
+    "title_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: the subject of public procurement is goods, works and/or services containing objects of intellectual property rights",
     "archive": false,
     "accelerated": [
-      false,
-      true
+      true,
+      false
     ],
     "legislation": [
       {
@@ -89,8 +89,8 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1505"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Абзац 4 пункту 2 частини 1 статті 51",
-        "article_en": "Paragraph 4 sub-clause 2 part 1 article 51"
+        "article": "Абзац 4 пункту 2 частини 2 статті 51",
+        "article_en": "Paragraph 4 of clause 2 of part 2 of article 51"
       }
     ]
   },
@@ -112,8 +112,8 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1507"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 3 частини 1 статті 51",
-        "article_en": "Clause 3 part 1 article 51"
+        "article": "Пункт 3 частини 2 статті 51",
+        "article_en": "Clause 3 of part 2 of article 51"
       }
     ]
   },
@@ -135,18 +135,18 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1508"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 4 частини 1 статті 51",
-        "article_en": "Clause 4 part 1 article 51"
+        "article": "Пункт 4 частини 2 статті 51",
+        "article_en": "Clause 4 of part 2 of article 51"
       }
     ]
   },
   "additionalPurchase": {
     "title": "Після укладення публічного договору у замовника виникла необхідність у постачанні додаткового обсягу товару (товарів) того самого постачальника, що повинен частково замінити товар (товари) або доповнити наявний товар (товари), якщо в разі зміни постачальника замовник буде вимушений придбати товар (товари) з іншими технічними характеристиками, що призведе до виникнення несумісності, пов’язаної з експлуатацією і технічним обслуговуванням.",
-    "title_en": "After conclusion of a public contract, the procuring entity has a need to supply an additional volume of goods from the same supplier, which must partially replace or supplement the existing goods, where a change of supplier would force the procuring entity to acquire goods with different technical characteristics leading to incompatibility related to operation and maintenance",
+    "title_en": "After the conclusion of a public contract, the contracting authority has a need to procure new works or a service (services) consisting in the repetition of similar works or a service (services) from the same works contractor / service provider, provided that such works or service (services) conform to the basic project in accordance with which the original public contract was concluded under the procurement procedure set out in Article 16 of this Law.",
     "archive": false,
     "accelerated": [
-      false,
-      true
+      true,
+      false
     ],
     "legislation": [
       {
@@ -159,13 +159,13 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1509"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 5 частини 1 статті 51",
-        "article_en": "Clause 5 part 1 article 51"
+        "article": "Пункт 5 частини 2 статті 51",
+        "article_en": "Clause 5 of part 2 of article 51"
       }
     ]
   },
   "gasExchangeTrading": {
-    "title": "здійснення закупівлі природного газу суб’єктами ринку природного газу, визначеними Законом України \"Про ринок природного газу\", на товарних біржах, діяльність яких регулюється законом, що визначає правові умови створення та функціонування (діяльності) товарних бірж, та які відповідають вимогам Кодексу газотранспортної системи",
+    "title": "Здійснення закупівлі природного газу суб’єктами ринку природного газу, визначеними Законом України \"Про ринок природного газу\", на товарних біржах, діяльність яких регулюється законом, що визначає правові умови створення та функціонування (діяльності) товарних бірж, та які відповідають вимогам Кодексу газотранспортної системи",
     "title_en": "Procurement of natural gas by natural gas market entities, as defined by the Law of Ukraine \"On the Natural Gas Market\", on commodity exchanges regulated by the law governing the establishment and operation of commodity exchanges, which meet the requirements of the Gas Transmission System Code",
     "archive": false,
     "accelerated": [
@@ -182,18 +182,18 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1510"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 6 частини 1 статті 51",
-        "article_en": "Clause 6 part 1 article 51"
+        "article": "Пункт 6 частини 2 статті 51",
+        "article_en": "Clause 6 of part 2 of article 51"
       }
     ]
   },
   "supplierUnderLiquidation": {
-    "title": "закупівля товару (товарів) або послуги (послуг) здійснюється на особливо вигідних умовах, документально підтверджених замовником, зокрема за результатами аналізу ринку, у постачальника або надавача послуг, щодо якого розпочато ліквідацію, або у ліквідаторів у межах процедури банкрутства відповідно до угоди з кредиторами",
+    "title": "Закупівля товару (товарів) або послуги (послуг) здійснюється на особливо вигідних умовах, документально підтверджених замовником, зокрема за результатами аналізу ринку, у постачальника або надавача послуг, щодо якого розпочато ліквідацію, або у ліквідаторів у межах процедури банкрутства відповідно до угоди з кредиторами",
     "title_en": "Procurement of goods or services is carried out on especially advantageous terms, documented by the procuring entity, in particular based on market analysis results, from a supplier or service provider undergoing liquidation, or from liquidators within bankruptcy procedure in accordance with an agreement with creditors",
     "archive": false,
     "accelerated": [
-      false,
-      true
+      true,
+      false
     ],
     "legislation": [
       {
@@ -206,13 +206,13 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1511"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 7 частини 1 статті 51",
-        "article_en": "Clause 7 part 1 article 51"
+        "article": "Пункт 7 частини 2 статті 51",
+        "article_en": "Clause 7 of part 2 of article 51"
       }
     ]
   },
   "contestWinner": {
-    "title": "закупівля послуги (послуг) здійснюється за результатами конкурсу проектів, проведеного згідно із цим Законом, у переможця або одного з переможців конкурсу проектів згідно з умовами, передбаченими конкурсною документацією.",
+    "title": "Закупівля послуги (послуг) здійснюється за результатами конкурсу проектів, проведеного згідно із цим Законом, у переможця або одного з переможців конкурсу проектів згідно з умовами, передбаченими конкурсною документацією.",
     "title_en": "Procurement of a service is carried out based on the results of a project competition held in accordance with this Law, from the winner or one of the winners of the project competition, in accordance with the conditions specified in the competition documentation",
     "archive": false,
     "accelerated": [
@@ -229,18 +229,18 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1512"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 8 частини 1 статті 51",
-        "article_en": "Clause 8 part 1 article 51"
+        "article": "Пункт 8 частини 2 статті 51",
+        "article_en": "Clause 8 of part 2 of article 51"
       }
     ]
   },
   "additionalConstruction": {
     "title": "Після укладення публічного договору у замовника виникла необхідність у закупівлі нових робіт чи послуги (послуг), що полягають у повторюванні аналогічних робіт чи послуги (послуг), у того самого виконавця робіт / надавача послуги (послуг), за умови що такі роботи чи послуга (послуги) відповідають основному проекту, згідно з яким було укладено початковий публічний договір згідно з процедурою закупівлі, визначеною статтею 16 цього Закону.",
-    "title_en": "After conclusion of a public contract, the procuring entity has a need to procure new works or services consisting of the repetition of similar works or services from the same contractor/service provider, provided such works or services conform to the underlying project under which the initial public contract was concluded",
+    "title_en": "After conclusion of a public contract, the procuring entity has a need to procure new works or services consisting of the repetition of similar works or services from the same contractor/service provider, provided such works or services conform to the underlying project under which the initial public contract was concluded in accordance with the procurement procedure specified in Article 16 of this Law",
     "archive": false,
     "accelerated": [
-      false,
-      true
+      true,
+      false
     ],
     "legislation": [
       {
@@ -253,13 +253,13 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1513"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 9 частини 1 статті 51",
-        "article_en": "Clause 9 part 1 article 51"
+        "article": "Пункт 9 частини 2 статті 51",
+        "article_en": "Clause 9 of part 2 of article 51"
       }
     ]
   },
   "managedAccessMedicines": {
-    "title": "якщо предметом закупівлі є оригінальні (інноваційні) лікарські засоби, що підлягають закупівлі за договорами керованого доступу, що укладаються відповідно до закону центральним органом виконавчої влади, що забезпечує формування та реалізує державну політику у сфері охорони здоров’я, або за його дорученням особою, уповноваженою на здійснення закупівель у сфері охорони здоров’я, з власником реєстраційного посвідчення на оригінальний (інноваційний) лікарський засіб або уповноваженим ним представником.",
+    "title": "Якщо предметом закупівлі є оригінальні (інноваційні) лікарські засоби, що підлягають закупівлі за договорами керованого доступу, що укладаються відповідно до закону центральним органом виконавчої влади, що забезпечує формування та реалізує державну політику у сфері охорони здоров’я, або за його дорученням особою, уповноваженою на здійснення закупівель у сфері охорони здоров’я, з власником реєстраційного посвідчення на оригінальний (інноваційний) лікарський засіб або уповноваженим ним представником.",
     "title_en": "Where the subject of procurement is an original (innovative) medicinal product subject to procurement under managed-access agreements concluded, in accordance with the law, by the central executive body responsible for health-care policy (or, on its instruction, a person authorised to conduct health-sector procurement) with the holder of the marketing authorisation for the original (innovative) medicinal product or its authorised representative",
     "archive": false,
     "accelerated": [
@@ -276,8 +276,8 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1514"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 10 частини 1 статті 51",
-        "article_en": "Clause 10 part 1 article 51"
+        "article": "Пункт 10 частини 2 статті 51",
+        "article_en": "Clause 10 of part 2 of article 51"
       }
     ]
   },
@@ -299,8 +299,8 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1515"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Пункт 11 частини 1 статті 51",
-        "article_en": "Clause 11 part 1 article 51"
+        "article": "Пункт 11 частини 2 статті 51",
+        "article_en": "Clause 11 of part 2 of article 51"
       }
     ]
   }
