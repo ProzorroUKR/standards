@@ -4,7 +4,7 @@
     "title_en": "Lack of confirmed experience",
     "description": "Учасник не має підтвердженого досвіду здійснення діяльності, визначеної абзацом другим частини шостої цієї статті, протягом щонайменше трьох років, що передують року подання документів для участі у попередній кваліфікації.",
     "description_en": "The participant has no confirmed experience in carrying out the activities defined in the second paragraph of part six of this article for at least three years preceding the year of submission of documents for participation in pre-qualification.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -26,7 +26,7 @@
     "title_en": "Related to the seized asset owner or case defendant",
     "description": "Учасник є особою, пов’язаною з власником арештованого активу, підозрюваним, обвинуваченим у відповідному кримінальному провадженні, відповідачем у справі про визнання необґрунтованими активів та їх стягнення в дохід держави (пов’язаною особою).",
     "description_en": "The participant is a person related to the owner of the seized asset, a suspect, an accused in the relevant criminal proceedings, a defendant in a case on recognizing assets as unjustified and recovering them into the state revenue (related person).",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -60,7 +60,7 @@
     "title_en": "Ultimate beneficial owner or founder from an aggressor state",
     "description": "Учасник є кінцевим бенефіціарним власником та перебуває у складі засновників (учасників) або структурі власності юридичної особи фізичних або юридичних осіб, місцем проживання (розташування) або реєстрації яких є держава, визнана Верховною Радою України державою-агресором.",
     "description_en": "The participant is the ultimate beneficial owner and is part of the founders (participants) or ownership structure of a legal entity of physical or legal entities whose place of residence (location) or registration is a state recognized by the Verkhovna Rada of Ukraine as an aggressor state.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -82,7 +82,7 @@
     "title_en": "Registration in an aggressor state or high-risk AML jurisdiction",
     "description": "Учасник має місце реєстрації чи місцезнаходження в державі, визнаній Верховною Радою України державою-агресором, та/або в державі (юрисдикції), що не виконує чи неналежним чином виконує рекомендації міжнародних, міжурядових організацій, задіяних у сфері боротьби з легалізацією (відмиванням) доходів, одержаних злочинним шляхом, фінансуванням тероризму чи фінансуванням розповсюдження зброї масового знищення.",
     "description_en": "The participant has a place of registration or location in a state recognized by the Verkhovna Rada of Ukraine as an aggressor state, and/or in a state (jurisdiction) that does not fulfill or improperly fulfills the recommendations of international, intergovernmental organizations involved in the fight against the legalization (laundering) of proceeds from crime, terrorist financing or the financing of the proliferation of weapons of mass destruction.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -104,7 +104,7 @@
     "title_en": "Ownership of a share or subdivision in an aggressor state",
     "description": "Учасник володіє прямо та/або опосередковано, самостійно чи спільно з іншими особами часткою в юридичній особі, яка зареєстрована чи є податковим резидентом або місцезнаходженням якої є держава, визнана Верховною Радою України державою-агресором, та/або має відокремлений підрозділ у державі, визнаній Верховною Радою України державою-агресором.",
     "description_en": "The participant owns directly and/or indirectly, alone or jointly with other persons, a share in a legal entity registered or a tax resident or located in a state recognized by the Verkhovna Rada of Ukraine as an aggressor state, and/or has a separate subdivision in a state recognized by the Verkhovna Rada of Ukraine as an aggressor state.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -126,7 +126,7 @@
     "title_en": "Subject to Ukrainian sanctions",
     "description": "Учасник та/або кінцевий бенефіціарний власник учасника є особою, до якої застосовано санкції згідно із Законом України \"Про санкції\".",
     "description_en": "The participant and/or the ultimate beneficial owner of the participant is a person subjected to sanctions according to the Law of Ukraine \"On Sanctions\".",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -148,7 +148,7 @@
     "title_en": "Subject to Ukrainian or international sanctions",
     "description": "Учасник є особою, до якої Україною, іноземними державами (крім держав, визнаних Верховною Радою України державами-агресорами), міждержавними об’єднаннями або міжнародними організаціями застосовані санкції.",
     "description_en": "The participant is a person subjected to sanctions by Ukraine, foreign states (except for states recognized by the Verkhovna Rada of Ukraine as aggressor states), interstate associations, or international organizations.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -170,7 +170,7 @@
     "title_en": "Terrorist activities",
     "description": "Учасник включений до переліку осіб, пов’язаних з провадженням терористичної діяльності.",
     "description_en": "The participant is included in the list of persons associated with carrying out terrorist activities.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -192,7 +192,7 @@
     "title_en": "Corruption or mercenary offenses",
     "description": "Службову (посадову) особу учасника було притягнуто згідно із законом до відповідальності за вчинення корупційного правопорушення або правопорушення, пов’язаного з корупцією, кримінального правопорушення, пов’язаного із легалізацією доходів, отриманих злочинним шляхом, та/або вчиненого з корисливих мотивів (крім випадків, якщо судимість за таке кримінальне правопорушення знято або погашено в установленому законом порядку).",
     "description_en": "An official of the participant was brought to responsibility according to the law for committing a corruption offense or a corruption-related offense, a criminal offense related to the legalization of proceeds from crime, and/or committed for mercenary motives (except when the criminal record for such an offense is removed or expunged in accordance with the law).",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -214,7 +214,7 @@
     "title_en": "Distorting bidding results",
     "description": "Учасник протягом останніх трьох років притягався до відповідальності за порушення, передбачене пунктом 4 частини другої статті 6, пунктом 1 статті 50 Закону України \"Про захист економічної конкуренції\", у вигляді вчинення антиконкурентних узгоджених дій, що стосуються спотворення результатів торгів, аукціонів, конкурсів, тендерів.",
     "description_en": "Within the last three years, the participant was brought to responsibility for a violation provided for in paragraph 4 of part two of Article 6, paragraph 1 of Article 50 of the Law of Ukraine \"On the Protection of Economic Competition\" in the form of committing anticompetitive concerted actions regarding the distortion of the results of bidding, auctions, competitions, tenders.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -236,7 +236,7 @@
     "title_en": "Presence of debts",
     "description": "Учасник має заборгованість із сплати податків і зборів (обов’язкових платежів), загальна сума якої дорівнює або перевищує 100 розмірів мінімальної місячної заробітної плати, встановленої законодавством України на день подання документів, або еквівалент цієї суми в іноземній валюті.",
     "description_en": "The participant has debts in the payment of taxes and fees (mandatory payments), the total amount of which equals or exceeds 100 minimum monthly wages established by the legislation of Ukraine on the day of submission of documents, or the equivalent of this amount in foreign currency.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -258,7 +258,7 @@
     "title_en": "Bankruptcy",
     "description": "Учасник визнаний у встановленому законом порядку банкрутом і стосовно нього відкрито ліквідаційну процедуру.",
     "description_en": "The participant has been declared bankrupt in the manner prescribed by law, and a liquidation procedure has been initiated against them.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -280,7 +280,7 @@
     "title_en": "Missing qualification documents",
     "description": "Учасник не подав необхідні документи для підтвердження відповідності кваліфікаційним вимогам.",
     "description_en": "The bidder has failed to submit the required documents confirming compliance with the qualification requirements.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -302,7 +302,7 @@
     "title_en": "Non-compliance with qualification requirements",
     "description": "Учасник за результатами розгляду поданих документів для підтвердження відповідності кваліфікаційним вимогам визнаний таким, що не відповідає кваліфікаційним вимогам.",
     "description_en": "The participant, based on the results of the review of the submitted documents for confirming compliance with qualification requirements, is recognized as not meeting the qualification requirements.",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -324,7 +324,7 @@
     "title_en": "Improper justification for abnormally low price",
     "description": "Учасником не надано обґрунтування аномально низької пропозиції або надане обґрунтування неналежне",
     "description_en": "The participant did not provide justification for the abnormally low price or the provided justification is improper",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -346,7 +346,7 @@
     "title_en": "Refusal to sign the contract",
     "description": "Переможець надав письмову відмову від підписання договору.",
     "description_en": "The winner provided a written refusal to sign the contract.",
-    "type": "winner",
+    "relatesTo": "winner",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -368,7 +368,7 @@
     "title_en": "Failure to sign the contract within the period",
     "description": "Переможець не підписав договір протягом 5 робочих днів після складення протоколу аукціону.",
     "description_en": "The winner did not sign the contract within 5 working days after the auction protocol was drawn up.",
-    "type": "winner",
+    "relatesTo": "winner",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -390,7 +390,7 @@
     "title_en": "Lack of business entity status",
     "description": "Учасник не є суб'єктом підприємницької діяльності, який зареєстрований в установленому законом порядку",
     "description_en": "The bidder is not a business entity registered in the manner prescribed by law",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -412,7 +412,7 @@
     "title_en": "Identification of grounds for disqualification",
     "description": "Виявлено підстави для дискваліфікації учасника, передбачені Законом про АРМА",
     "description_en": "Grounds for disqualification of the bidder provided for by the Law on ARMA have been identified",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
@@ -434,7 +434,7 @@
     "title_en": "Refusal to continue participating in the auction",
     "description": "Учасник відмовився продовжувати участь в аукціоні",
     "description_en": "The bidder refused to continue participating in the auction",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
       {
