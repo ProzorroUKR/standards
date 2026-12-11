@@ -4,7 +4,7 @@
     "title_en": "Non-compliance with qualification criteria",
     "description": "Учасник не відповідає кваліфікаційним критеріям",
     "description_en": "The bidder does not meet the qualification criteria",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   },
@@ -13,7 +13,7 @@
     "title_en": "Grounds for refusing participation",
     "description": "Наявні підстави для відмови в участі",
     "description_en": "The bidder is subject to one or more of the grounds for refusing participation in the procurement",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   },
@@ -22,7 +22,7 @@
     "title_en": "Non-compliance with notice or tender documentation requirements",
     "description": "Тендерна пропозиція не відповідає вимогам оголошення про закупівлю та/або тендерної документації",
     "description_en": "The bid does not comply with the requirements of the procurement notice and/or the tender documentation",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   },
@@ -31,7 +31,7 @@
     "title_en": "Missing bid security",
     "description": "Учасником не надано забезпечення тендерної пропозиції",
     "description_en": "The bidder has failed to provide bid security",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   },
@@ -40,7 +40,7 @@
     "title_en": "Technical specification or subject matter non-compliance",
     "description": "Тендерна пропозиція учасника не відповідає вимогам технічної специфікації та/або іншим вимогам до предмету закупівлі",
     "description_en": "The bid does not comply with the requirements of the technical specification and/or other requirements relating to the subject matter of the procurement",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   },
@@ -49,7 +49,7 @@
     "title_en": "Other grounds under contracting authority or development partner rules",
     "description": "Наявні інші підстави для відхилення учасника та/або його тендерної пропозиції відповідно до правил організатора закупівлі/партнера з розвитку",
     "description_en": "Other grounds for rejection of the bidder and/or its bid are applicable under the rules of the contracting authority/development partner",
-    "type": "tenderer",
+    "relatesTo": "tenderer",
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   },
@@ -58,7 +58,7 @@
     "title_en": "Refusal or failure to sign the contract",
     "description": "Переможець відмовився від укладання договору",
     "description_en": "The winner refused or failed to sign the contract",
-    "type": "winner",
+    "relatesTo": "winner",
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   },
@@ -67,7 +67,7 @@
     "title_en": "Other grounds for winner under contracting authority or development partner rules",
     "description": "Наявні інші підстави для відхилення переможця відповідно до правил організатора закупівлі/партнера з розвитку",
     "description_en": "Other grounds for rejection of winner are applicable under the rules of the contracting authority/development partner",
-    "type": "winner",
+    "relatesTo": "winner",
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   }
