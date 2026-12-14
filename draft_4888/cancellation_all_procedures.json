@@ -1,0 +1,440 @@
+{
+  "noDemand": [
+    {
+      "procedures": [
+        "openTendering",
+        "restrictedTendering",
+        "competitiveDialogue",
+        "competitiveNegotiation",
+        "innovationPartnership",
+        "esco",
+        "closeFrameworkAgreement",
+        "closeFrameworkAgreementSelectionUA"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 1 частини 1 статті 35",
+        "article_en": "Clause 1 of part 1 of article 35"
+      }
+    },
+    {
+      "procedures": [
+        "negotiatedWithoutPriorNotice"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 3 частини 8 статті 51",
+        "article_en": "Clause 3 of part 8 of article 51"
+      }
+    },
+    {
+      "procedures": [
+        "dynamicPurchasingSystem"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 1 частини 14 статті 53",
+        "article_en": "Clause 1 of part 14 of article 53"
+      }
+    },
+    {
+      "procedures": [
+        "competitiveOrdering"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 1 частини 11 статті 54",
+        "article_en": "Clause 1 of part 11 of article 54"
+      }
+    },
+    {
+      "procedures": [
+        "priceQuotation"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 1 частини 12 статті 55",
+        "article_en": "Clause 1 of part 12 of article 55"
+      }
+    },
+    {
+      "procedures": [
+        "requestForProposal"
+      ],
+      "legislation": []
+    }
+  ],
+  "unFixable": [
+    {
+      "procedures": [
+        "openTendering",
+        "restrictedTendering",
+        "competitiveDialogue",
+        "competitiveNegotiation",
+        "innovationPartnership",
+        "esco",
+        "closeFrameworkAgreement",
+        "closeFrameworkAgreementSelectionUA"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 2 частини 1 статті 35",
+        "article_en": "Clause 2 of part 1 of article 35"
+      }
+    },
+    {
+      "procedures": [
+        "negotiatedWithoutPriorNotice"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 2 частини 8 статті 51",
+        "article_en": "Clause 2 of part 8 of article 51"
+      }
+    },
+    {
+      "procedures": [
+        "competitiveOrdering"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 4 частини 11 статті 54",
+        "article_en": "Clause 4 of part 11 of article 54"
+      }
+    },
+    {
+      "procedures": [
+        "priceQuotation"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 4 частини 12 статті 55",
+        "article_en": "Clause 4 of part 12 of article 55"
+      }
+    },
+    {
+      "procedures": [
+        "requestForProposal"
+      ],
+      "legislation": []
+    }
+  ],
+  "forceMajeure": [
+    {
+      "procedures": [
+        "openTendering",
+        "restrictedTendering",
+        "competitiveDialogue",
+        "competitiveNegotiation",
+        "innovationPartnership",
+        "esco",
+        "closeFrameworkAgreement",
+        "closeFrameworkAgreementSelectionUA"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 4 частини 1 статті 35",
+        "article_en": "Clause 4 of part 1 of article 35"
+      }
+    },
+    {
+      "procedures": [
+        "dynamicPurchasingSystem"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 2 частини 14 статті 53",
+        "article_en": "Clause 2 of part 14 of article 53"
+      }
+    },
+    {
+      "procedures": [
+        "competitiveOrdering"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 3 частини 11 статті 54",
+        "article_en": "Clause 3 of part 11 of article 54"
+      }
+    },
+    {
+      "procedures": [
+        "priceQuotation"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 3 частини 12 статті 55",
+        "article_en": "Clause 3 of part 12 of article 55"
+      }
+    },
+    {
+      "procedures": [
+        "requestForProposal"
+      ],
+      "legislation": []
+    }
+  ],
+  "expensesCut": [
+    {
+      "procedures": [
+        "openTendering",
+        "restrictedTendering",
+        "competitiveDialogue",
+        "competitiveNegotiation",
+        "innovationPartnership",
+        "esco",
+        "closeFrameworkAgreement",
+        "closeFrameworkAgreementSelectionUA"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 3 частини 1 статті 35",
+        "article_en": "Clause 3 of part 1 of article 35"
+      }
+    },
+    {
+      "procedures": [
+        "negotiatedWithoutPriorNotice"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 4 частини 8 статті 51",
+        "article_en": "Clause 4 of part 8 of article 51"
+      }
+    },
+    {
+      "procedures": [
+        "competitiveOrdering"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 2 частини 11 статті 54",
+        "article_en": "Clause 2 of part 11 of article 54"
+      }
+    },
+    {
+      "procedures": [
+        "priceQuotation"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 2 частини 12 статті 55",
+        "article_en": "Clause 2 of part 12 of article 55"
+      }
+    },
+    {
+      "procedures": [
+        "requestForProposal"
+      ],
+      "legislation": []
+    }
+  ],
+  "noObjectiveness": [
+    {
+      "procedures": [
+        "negotiatedWithoutPriorNotice"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 1 частини 8 статті 51",
+        "article_en": "Clause 1 of part 8 of article 51"
+      }
+    }
+  ],
+  "dateViolation": [
+    {
+      "procedures": [
+        "negotiatedWithoutPriorNotice"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Пункт 5 частини 8 статті 51",
+        "article_en": "Clause 5 of part 8 of article 51"
+      }
+    }
+  ],
+  "noLocalization": [
+    {
+      "procedures": [
+        "openTendering",
+        "restrictedTendering",
+        "competitiveOrdering",
+        "priceQuotation",
+        "closeFrameworkAgreement"
+      ],
+      "legislation": {
+        "version": "2026-05-27",
+        "scheme": "LAW4888",
+        "identifier": {
+          "id": "4888-IX",
+          "legalName": "Закон України \"Про публічні закупівлі\"",
+          "legalName_en": "Law of Ukraine \"On Public Procurement\"",
+          "uri": "https://zakon.rada.gov.ua/laws/show/4888-20"
+        },
+        "type": "NATIONAL_LEGISLATION",
+        "article": "Абзац 7 пункту 8 частини 5 розділу XIV",
+        "article_en": "Paragraph 7 of clause 8 of part 5 of section XIV"
+      }
+    }
+  ],
+  "otherGrounds": [
+    {
+      "procedures": [
+        "requestForProposal"
+      ],
+      "legislation": []
+    }
+  ]
+}
