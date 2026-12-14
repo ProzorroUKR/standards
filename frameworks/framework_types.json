@@ -11,6 +11,12 @@
     "description_uk": "Відбір учасників, що використовується для формування динамічного переліку постачальників, серед яких проводяться закупівлі товарів, робіт і послуг.",
     "name_uk": "Динамічна система закупівель"
   },
+  "defensePurchasingSystem": {
+    "description_en": "Selection of participants, which is used to form a dynamic list of suppliers, among which purchases of goods, works and services are carried out for defense needs.",
+    "name_en": "Dynamic purchasing system for defense needs",
+    "description_uk": "Відбір учасників, що використовується для формування динамічного переліку постачальників, серед яких проводяться закупівлі товарів, робіт і послуг для потреб оборони.",
+    "name_uk": "Динамічна система закупівель для потреб оборони"
+  },
   "internationalFinancialInstitutions": {
     "description_en": "The selection of participants used for the formation of prequalified suppliers among whom the procurement of goods, works, and services is carried out by International Financial Institutions.",
     "name_en": "Prequalification of Participants",
