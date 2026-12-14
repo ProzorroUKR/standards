@@ -4,7 +4,7 @@
     "title_en": "Failure to remedy inconsistencies or change of procurement subject",
     "description_uk": "Учасник спрощеної закупівлі не виправив виявлені державним замовником після розкриття пропозицій невідповідності в інформації та/або документах, що подані ним у складі своєї пропозиції, та/або змінив предмет закупівлі (його найменування, марку, модель тощо) під час виправлення виявлених державним замовником невідповідностей протягом 24 годин з моменту розміщення замовником в електронній системі закупівель повідомлення з вимогою про усунення таких невідповідностей",
     "description_en": "The participant of the simplified procurement did not correct the inconsistencies in the information and/or documents submitted in their proposal, which were identified by the state customer after the opening of proposals, and/or changed the subject of procurement during the correction of the identified inconsistencies, within 24 hours from the moment the customer posted a notice demanding the elimination of such inconsistencies in the electronic procurement system",
-    "type": "supplier",
+    "relatesTo": "supplier",
     "legislation": [
       {
         "version": "2026-06-04",
@@ -26,7 +26,7 @@
     "title_en": "Refusal or failure to conclude the contract",
     "description_uk": "Переможець відмовився від підписання державного контракту (договору) відповідно до вимог запиту пропозиції або пропозиції та/або у разі неукладення державного контракту (договору) у строк, встановлений пунктом 90 цих особливостей",
     "description_en": "The winner refused to sign the state contract (agreement) in accordance with the requirements of the request for proposal or proposal and/or in case of failure to conclude the state contract (agreement) within the period established by clause 90 of these features",
-    "type": "winner",
+    "relatesTo": "winner",
     "legislation": [
       {
         "version": "2026-06-04",
@@ -48,7 +48,7 @@
     "title_en": "Failure to provide documents confirming absence of refusal grounds",
     "description_uk": "Переможець не надав у спосіб, зазначений в запиті пропозицій, документи, що підтверджують відсутність підстав, визначених у підпунктах 3, 5, 6 і 12 пункту 47 особливостей здійснення публічних закупівель товарів, робіт і послуг для замовників, передбачених Законом України \"Про публічні закупівлі\", на період дії правового режиму воєнного стану в Україні та протягом 90 днів з дня його припинення або скасування, затверджених постановою Кабінету Міністрів України від 12 жовтня 2022 р. № 1178, крім випадку, зазначеного в абзаці другому пункту 87 цих особливостей",
     "description_en": "The winner did not provide in the manner specified in the request for proposals, documents confirming the absence of grounds defined in subclauses 3, 5, 6 and 12 of clause 47 of the features of public procurement approved by the Cabinet of Ministers Decree No. 1178, except for the case specified in the second paragraph of clause 87 of these features",
-    "type": "winner",
+    "relatesTo": "winner",
     "legislation": [
       {
         "version": "2026-06-04",
@@ -70,7 +70,7 @@
     "title_en": "Submission of two or more proposals",
     "description_uk": "Переможець подав більш як одну пропозицію на запит пропозиції, у тому числі до визначеної в запиті пропозицій частини предмета закупівлі (лота)",
     "description_en": "The winner submitted more than one proposal to the request for proposal, including to the part of the procurement subject (lot) defined in the request for proposals",
-    "type": "winner",
+    "relatesTo": "winner",
     "legislation": [
       {
         "version": "2026-06-04",
@@ -92,7 +92,7 @@
     "title_en": "Failure to provide contract performance security",
     "description_uk": "Переможець не надав забезпечення виконання державного контракту (договору), якщо таке забезпечення вимагалося державним замовником",
     "description_en": "The winner did not provide performance guarantee for the state contract (agreement), if such guarantee was required by the state customer",
-    "type": "winner",
+    "relatesTo": "winner",
     "legislation": [
       {
         "version": "2026-06-04",
@@ -114,7 +114,7 @@
     "title_en": "Failure to perform obligations under a previous contract",
     "description_uk": "Переможець запиту пропозицій не виконав свої зобов’язання за раніше укладеним державним контрактом (договором) з державним замовником, яким оголошено запит пропозиції, що призвело до його дострокового розірвання, і було застосовано санкції у вигляді штрафів та/або відшкодування збитків протягом трьох років з дати дострокового розірвання такого державного контракту (договору)",
     "description_en": "The winner of the request for proposals failed to fulfill obligations under a previously concluded state contract (agreement) with the state customer who announced the request for proposal, which led to its early termination, and sanctions were applied in the form of fines and/or damages within three years from the date of early termination of such state contract (agreement)",
-    "type": "winner",
+    "relatesTo": "winner",
     "legislation": [
       {
         "version": "2026-06-04",
