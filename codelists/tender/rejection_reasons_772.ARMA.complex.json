@@ -149,7 +149,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 4 частини 7 статті 21(3)",
         "article_en": "Clause 4 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -184,7 +184,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 5 частини 7 статті 21(3)",
         "article_en": "Clause 5 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -219,7 +219,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 6 частини 7 статті 21(3)",
         "article_en": "Clause 6 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -254,7 +254,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 7 частини 7 статті 21(3)",
         "article_en": "Clause 7 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -289,7 +289,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 8 частини 7 статті 21(3)",
         "article_en": "Clause 8 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -324,7 +324,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 9 частини 7 статті 21(3)",
         "article_en": "Clause 9 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -359,7 +359,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 10 частини 7 статті 21(3)",
         "article_en": "Clause 10 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -394,7 +394,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 11 частини 7 статті 21(3)",
         "article_en": "Clause 11 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -429,7 +429,7 @@
         "type": "NATIONAL_LEGISLATION",
         "article_uk": "Пункт 12 частини 7 статті 21(3)",
         "article_en": "Clause 12 of part 7 of article 21(3)"
-      },      
+      },
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
@@ -509,7 +509,6 @@
     "description_en": "The winner provided a written refusal to sign the contract.",
     "relatesTo": "winner",
     "legislation": [
-
       {
         "version": "2026-01-31",
         "scheme": "LAW772",
