@@ -17,7 +17,7 @@
     "scheme": "ORGANIZER_RULES",
     "legislation": []
   },
-  "REJECTION.OTHER.REQUIREMENTS_VIOLATION": {
+  "REJECTION.OTHER.TENDER_DOCUMENTATION_MISMATCH": {
     "title": "Невідповідність вимогам оголошення або тендерної документації",
     "title_en": "Non-compliance with notice or tender documentation requirements",
     "description": "Тендерна пропозиція не відповідає вимогам оголошення про закупівлю та/або тендерної документації",
