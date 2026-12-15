@@ -835,23 +835,6 @@
   {
     "idFkv": 0,
     "programType": 1,
-    "code": "0417000",
-    "level": 2,
-    "isactive": 1,
-    "outputbase": null,
-    "parentCode": "0410000",
-    "actyvPr": 1,
-    "name": "Державна служба України з питань геодезії, картографії та кадастру",
-    "dateto": null,
-    "details": 0,
-    "comment": null,
-    "datefrom": "2026-01-01",
-    "id": 2738,
-    "inputbase": "Закон"
-  },
-  {
-    "idFkv": 0,
-    "programType": 1,
     "code": "0418000",
     "level": 2,
     "isactive": 0,
