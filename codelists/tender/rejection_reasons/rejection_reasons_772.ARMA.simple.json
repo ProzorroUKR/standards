@@ -322,8 +322,8 @@
   "REJECTION.ARMA.ABNORMALLY_LOW_PRICE_UNJUSTIFIED": {
     "title": "Неналежне обґрунтування аномально низької пропозиції",
     "title_en": "Improper justification for abnormally low price",
-    "description": "Учасником не надано обґрунтування аномально низької пропозиції або надане обґрунтування неналежне",
-    "description_en": "The participant did not provide justification for the abnormally low price or the provided justification is improper",
+    "description": "Учасником не надано обґрунтування аномально низької пропозиції або надане обґрунтування неналежне.",
+    "description_en": "The participant did not provide justification for the abnormally low price or the provided justification is improper.",
     "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
@@ -388,8 +388,8 @@
   "REJECTION.ARMA.NO_BUSINESS_ENTITY_STATUS": {
     "title": "Відсутність статусу суб'єкта підприємницької діяльності",
     "title_en": "Lack of business entity status",
-    "description": "Учасник не є суб'єктом підприємницької діяльності, який зареєстрований в установленому законом порядку",
-    "description_en": "The bidder is not a business entity registered in the manner prescribed by law",
+    "description": "Учасник не є суб'єктом підприємницької діяльності, який зареєстрований в установленому законом порядку.",
+    "description_en": "The bidder is not a business entity registered in the manner prescribed by law.",
     "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
@@ -410,8 +410,8 @@
   "REJECTION.ARMA.DISQUALIFICATION_GROUNDS": {
     "title": "Виявлення підстав для дискваліфікації",
     "title_en": "Identification of grounds for disqualification",
-    "description": "Виявлено підстави для дискваліфікації учасника, передбачені Законом про АРМА",
-    "description_en": "Grounds for disqualification of the bidder provided for by the Law on ARMA have been identified",
+    "description": "Виявлено підстави для дискваліфікації учасника, передбачені Законом про АРМА.",
+    "description_en": "Grounds for disqualification of the bidder provided for by the Law on ARMA have been identified.",
     "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
@@ -432,8 +432,8 @@
   "REJECTION.ARMA.REFUSAL_TO_CONTINUE_AUCTION": {
     "title": "Відмова продовжувати участь в аукціоні",
     "title_en": "Refusal to continue participating in the auction",
-    "description": "Учасник відмовився продовжувати участь в аукціоні",
-    "description_en": "The bidder refused to continue participating in the auction",
+    "description": "Учасник відмовився продовжувати участь в аукціоні.",
+    "description_en": "The bidder refused to continue participating in the auction.",
     "relatesTo": "tenderer",
     "scheme": "LAW772",
     "legislation": [
