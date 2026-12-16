@@ -7,6 +7,14 @@
     "defense",
     "special"
   ],
+  "defensePurchasingSystem": [
+    "authority",
+    "social",
+    "central",
+    "general",
+    "defense",
+    "special"
+  ],
   "electronicCatalogue": [
     "central"
   ],
