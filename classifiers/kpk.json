@@ -50844,6 +50844,26 @@
   {
     "idFkv": 0,
     "programType": 0,
+    "code": "3810000",
+    "level": 1,
+    "isactive": 1,
+    "outputbase": null,
+    "parentCode": null,
+    "actyvPr": 0,
+    "name": "Міністерство культури України (загальнодержавні видатки та кредитування)",
+    "dateto": "2026-12-31",
+    "details": 0,
+    "comment": null,
+    "datefrom": "2026-12-02",
+    "id": 3900,
+    "inputbase": "Розпис",
+    "years": [
+      2026
+    ]
+  },
+  {
+    "idFkv": 0,
+    "programType": 0,
     "code": "3811000",
     "level": 2,
     "isactive": 0,
@@ -50920,6 +50940,26 @@
     "inputbase": "Закон",
     "years": [
       2027
+    ]
+  },
+  {
+    "idFkv": 0,
+    "programType": 1,
+    "code": "3811000",
+    "level": 2,
+    "isactive": 1,
+    "outputbase": null,
+    "parentCode": "3810000",
+    "actyvPr": 0,
+    "name": "Міністерство культури України (загальнодержавні видатки та кредитування)",
+    "dateto": "2026-12-31",
+    "details": 0,
+    "comment": null,
+    "datefrom": "2026-12-16",
+    "id": 3904,
+    "inputbase": "Розпис",
+    "years": [
+      2026
     ]
   },
   {
@@ -51000,6 +51040,26 @@
     "inputbase": "Закон",
     "years": [
       2025
+    ]
+  },
+  {
+    "idFkv": 317,
+    "programType": 1,
+    "code": "3811050",
+    "level": 3,
+    "isactive": 1,
+    "outputbase": null,
+    "parentCode": "3811000",
+    "actyvPr": 0,
+    "name": "Субвенція з державного бюджету місцевим бюджетам для забезпечення діяльності закладів культури, які постраждали внаслідок збройної агресії Російської Федерації проти України",
+    "dateto": "2026-12-31",
+    "details": 1,
+    "comment": null,
+    "datefrom": "2026-12-08",
+    "id": 3905,
+    "inputbase": "Розпис",
+    "years": [
+      2026
     ]
   },
   {
