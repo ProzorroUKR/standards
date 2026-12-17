@@ -7,6 +7,18 @@
     "title_uk": "Здійснення кваліфікаційного відбору кандидатів до рамкової угоди стало неможливим внаслідок дії непереборної сили",
     "title_en": "The qualification selection of candidates for the framework agreement became impossible due to force majeure"
   },
+  "prolongationFramework": {
+    "title_uk": "...",
+    "title_en": "..."
+  },
+  "addCategoriesFramework": {
+    "title_uk": "...",
+    "title_en": "..."
+  },
+  "removeCategoriesFramework": {
+    "title_uk": "...",
+    "title_en": "..."
+  },
   "other": {
     "title_uk": "Інше",
     "title_en": "Other"

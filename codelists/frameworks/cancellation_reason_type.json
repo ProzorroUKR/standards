@@ -1,0 +1,14 @@
+{
+  "noDemand": {
+    "title_uk": "Відсутня подальша потреба в закупівлі з використанням рамкової угоди",
+    "title_en": "There is no further need for procurement using a framework agreement"
+  },
+  "forceMajeure": {
+    "title_uk": "Здійснення кваліфікаційного відбору кандидатів до рамкової угоди стало неможливим внаслідок дії непереборної сили",
+    "title_en": "The qualification selection of candidates for the framework agreement became impossible due to force majeure"
+  },
+  "insufficientSubmissions": {
+    "title_uk": "На момент закінчення строку подання заявок подано менше трьох заявок",
+    "title_en": "Fewer than three submissions were submitted by the submission deadline"
+  }
+}
