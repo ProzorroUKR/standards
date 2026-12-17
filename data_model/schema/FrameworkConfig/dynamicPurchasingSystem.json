@@ -4,37 +4,43 @@
     "restrictedDerivatives": {
       "type": "boolean",
       "enum": [
-        true,
         false
       ],
       "default": false
     },
     "clarificationUntilDuration": {
       "type": "integer",
-      "minimum": 3,
-      "maximum": 3,
-      "default": 3
-    },
-    "qualificationComplainDuration": {
-      "type": "integer",
       "minimum": 0,
       "maximum": 0,
       "default": 0
     },
+    "qualificationComplainDuration": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 10,
+      "default": 10
+    },
     "hasItems": {
       "type": "boolean",
       "enum": [
-        true,
-        false
+        true
       ],
-      "default": false
+      "default": true
+    },
+    "hasMarketplace": {
+      "type": "boolean",
+      "enum": [
+        true
+      ],
+      "default": true
     }
   },
   "required": [
     "restrictedDerivatives",
     "clarificationUntilDuration",
     "qualificationComplainDuration",
-    "hasItems"
+    "hasItems",
+    "hasMarketplace"
   ],
   "additionalProperties": false
 }

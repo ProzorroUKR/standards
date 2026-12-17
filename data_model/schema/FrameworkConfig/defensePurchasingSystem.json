@@ -28,13 +28,21 @@
         false
       ],
       "default": false
+    },
+    "hasMarketplace": {
+      "type": "boolean",
+      "enum": [
+        false
+      ],
+      "default": false
     }
   },
   "required": [
     "restrictedDerivatives",
     "clarificationUntilDuration",
     "qualificationComplainDuration",
-    "hasItems"
+    "hasItems",
+    "hasMarketplace"
   ],
   "additionalProperties": false
 }
