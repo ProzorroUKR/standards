@@ -240,7 +240,7 @@
       "REJECTION.OTHER.ORGANIZER_RULES_WINNER"
     ]
   },
-  "simpleAsset": {
+  "simpleAsset.arma": {
     "dictionary": "rejection_reasons_772.ARMA.simple.json",
     "codes": [
       "REJECTION.ARMA.NO_PROVED_EXPERIENCE",
@@ -265,7 +265,7 @@
       "REJECTION.ARMA.REFUSAL_TO_CONTINUE_AUCTION"
     ]
   },
-  "complexAsset": {
+  "complexAsset.arma": {
     "dictionary": "rejection_reasons_772.ARMA.complex.json",
     "codes": [
       "REJECTION.ARMA.NO_PROVED_EXPERIENCE",
