@@ -2,6 +2,8 @@
   "twiceUnsuccessful": {
     "title": "Відкриті торги або торги з обмеженою участю було відмінено, у тому числі частково (за лотом), через неподання жодної тендерної пропозиції",
     "title_en": "Open bidding or bidding with limited participation was cancelled, including partially (by lot), due to failure to submit any tender offer",
+    "description": "Відкриті торги або торги з обмеженою участю було відмінено, у тому числі частково (за лотом), через неподання жодної тендерної пропозиції.",
+    "description_en": "Open bidding or bidding with limited participation was cancelled, including partially (by lot), due to failure to submit any tender offer",
     "archive": false,
     "accelerated": [
       true,
@@ -26,6 +28,8 @@
   "artPurchase": {
     "title": "Товар (товари), роботи та/або послуга (послуги) можуть бути виконані, поставлені та/або надані виключно певним суб’єктом господарювання за наявності однієї з таких підстав: предмет закупівлі полягає у створенні або придбанні витвору мистецтва або художнього виконання",
     "title_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: the subject of procurement is the creation or acquisition of a work of art or artistic performance",
+    "description": "Товар (товари), роботи та/або послуга (послуги) можуть бути виконані, поставлені та/або надані виключно певним суб’єктом господарювання за наявності однієї з таких підстав: предмет закупівлі полягає у створенні або придбанні витвору мистецтва або художнього виконання",
+    "description_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: the subject of procurement is the creation or acquisition of a work of art or artistic performance",
     "archive": false,
     "accelerated": [
       false
@@ -41,14 +45,16 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1503"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Абзац 2 пункту 2 частини 2 статті 51",
-        "article_en": "Paragraph 2 of clause 2 of part 2 of article 51"
+        "article": "Абзац 1 пункту 2 частини 2 статті 51",
+        "article_en": "Paragraph 1 of clause 2 of part 2 of article 51"
       }
     ]
   },
   "technicalReasons": {
     "title": "Товар (товари), роботи та/або послуга (послуги) можуть бути виконані, поставлені та/або надані виключно певним суб’єктом господарювання за наявності однієї з таких підстав: конкуренція відсутня з технічних причин, що має бути документально підтверджено замовником",
     "title_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: absence of competition for technical reasons, which must be documented by the procuring entity",
+    "description": "Товар (товари), роботи та/або послуга (послуги) можуть бути виконані, поставлені та/або надані виключно певним суб’єктом господарювання за наявності однієї з таких підстав: конкуренція відсутня з технічних причин, що має бути документально підтверджено замовником",
+    "description_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: absence of competition for technical reasons, which must be documented by the procuring entity",
     "archive": false,
     "accelerated": [
       true,
@@ -65,14 +71,16 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1504"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Абзац 3 пункту 2 частини 2 статті 51",
-        "article_en": "Paragraph 3 of clause 2 of part 2 of article 51"
+        "article": "Абзац 2 пункту 2 частини 2 статті 51",
+        "article_en": "Paragraph 2 of clause 2 of part 2 of article 51"
       }
     ]
   },
   "intProperty": {
     "title": "Товар (товари), роботи та/або послуга (послуги) можуть бути виконані, поставлені та/або надані виключно певним суб’єктом господарювання за наявності однієї з таких підстав: предметом публічних закупівель є товар (товари), роботи та/або послуги (послуга), що містять об’єкти права інтелектуальної власності",
     "title_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: the subject of public procurement is goods, works and/or services containing objects of intellectual property rights",
+    "description": "Товар (товари), роботи та/або послуга (послуги) можуть бути виконані, поставлені та/або надані виключно певним суб’єктом господарювання за наявності однієї з таких підстав: предметом публічних закупівель є товар (товари), роботи та/або послуги (послуга), що містять об’єкти права інтелектуальної власності",
+    "description_en": "Goods, works and/or services can be performed, supplied and/or provided exclusively by a specific economic operator, where one of the following grounds exists: the subject of public procurement is goods, works and/or services containing objects of intellectual property rights",
     "archive": false,
     "accelerated": [
       true,
@@ -89,14 +97,16 @@
           "uri": "https://zakon.rada.gov.ua/laws/show/4888-20#n1505"
         },
         "type": "NATIONAL_LEGISLATION",
-        "article": "Абзац 4 пункту 2 частини 2 статті 51",
-        "article_en": "Paragraph 4 of clause 2 of part 2 of article 51"
+        "article": "Абзац 3 пункту 2 частини 2 статті 51",
+        "article_en": "Paragraph 3 of clause 2 of part 2 of article 51"
       }
     ]
   },
   "urgentNecessity": {
     "title": "Це критично необхідно, якщо з причин надзвичайної невідкладності, зумовленої непередбачуваними для замовника обставинами, строки для проведення відкритих торгів або торгів з обмеженою участю, або конкурентної процедури з переговорами не можуть бути дотримані.",
-    "title_en": "Critically necessary where, due to extreme urgency caused by circumstances unforeseeable by the procuring entity, the time limits for open bidding, bidding with limited participation, or a competitive procedure with negotiations cannot be met",
+    "title_en": "This is strictly necessary where, for reasons of extreme urgency brought about by circumstances unforeseeable by the contracting authority, the time limits for open tendering, restricted tendering or the competitive procedure with negotiation cannot be complied with.",
+    "description": "Це критично необхідно, якщо з причин надзвичайної невідкладності, зумовленої непередбачуваними для замовника обставинами, строки для проведення відкритих торгів або торгів з обмеженою участю, або конкурентної процедури з переговорами не можуть бути дотримані. Обставини, що підтверджують надзвичайну невідкладність, не повинні бути пов’язані або зумовлені діями, рішеннями або бездіяльністю замовника та мають бути документально підтверджені замовником",
+    "description_en": "This is strictly necessary where, for reasons of extreme urgency brought about by circumstances unforeseeable by the contracting authority, the time limits for open tendering, restricted tendering or the competitive procedure with negotiation cannot be complied with. The circumstances substantiating the extreme urgency must not be connected with or caused by any actions, decisions or omissions of the contracting authority and must be documented by the contracting authority",
     "archive": false,
     "accelerated": [
       true
@@ -120,6 +130,8 @@
   "researchAndDevelopment": {
     "title": "Товари, які є предметом закупівлі, виробляються виключно для цілей досліджень, експериментів, вивчення або розробок",
     "title_en": "The goods being procured are produced exclusively for the purposes of research, experimentation, study or development",
+    "description": "Товари, які є предметом закупівлі, виробляються виключно для цілей досліджень, експериментів, вивчення або розробок. Публічні договори, укладені на підставі цього пункту, не повинні включати серійне виробництво товарів для цілей демонстрації комерційної придатності або покриття витрат на дослідження і розробки",
+    "description_en": "The products which are the subject of the procurement are manufactured purely for the purpose of research, experimentation, study or development. Public contracts awarded pursuant to this point shall not include quantity production of products to establish commercial viability or to recover research and development costs",
     "archive": false,
     "accelerated": [
       false
@@ -142,7 +154,9 @@
   },
   "additionalPurchase": {
     "title": "Після укладення публічного договору у замовника виникла необхідність у постачанні додаткового обсягу товару (товарів) того самого постачальника, що повинен частково замінити товар (товари) або доповнити наявний товар (товари), якщо в разі зміни постачальника замовник буде вимушений придбати товар (товари) з іншими технічними характеристиками, що призведе до виникнення несумісності, пов’язаної з експлуатацією і технічним обслуговуванням.",
-    "title_en": "After the conclusion of a public contract, the contracting authority has a need to procure new works or a service (services) consisting in the repetition of similar works or a service (services) from the same works contractor / service provider, provided that such works or service (services) conform to the basic project in accordance with which the original public contract was concluded under the procurement procedure set out in Article 16 of this Law.",
+    "title_en": "After the conclusion of a public contract, the contracting authority needs additional deliveries of goods from the original supplier, intended either as a partial replacement of the goods or as an addition to existing goods, where a change of supplier would oblige the contracting authority to acquire goods having different technical characteristics, which would result in incompatibility in operation and maintenance.",
+    "description": "Після укладення публічного договору у замовника виникла необхідність у постачанні додаткового обсягу товару (товарів) того самого постачальника, що повинен частково замінити товар (товари) або доповнити наявний товар (товари), якщо в разі зміни постачальника замовник буде вимушений придбати товар (товари) з іншими технічними характеристиками, що призведе до виникнення несумісності, пов’язаної з експлуатацією і технічним обслуговуванням. Закупівля додаткового обсягу товару (товарів) у того самого постачальника здійснюється протягом трьох років після укладення публічного договору, за умови що загальна вартість усіх публічних договорів на закупівлю додаткових обсягів товару (товарів) не перевищує 50 відсотків ціни публічного договору, укладеного за результатами конкурентної процедури закупівлі",
+    "description_en": "After the conclusion of a public contract, the contracting authority needs additional deliveries of goods from the original supplier, intended either as a partial replacement of the goods or as an addition to existing goods, where a change of supplier would oblige the contracting authority to acquire goods having different technical characteristics, which would result in incompatibility in operation and maintenance. The procurement of additional quantities of goods from the same supplier shall be carried out within three years after the conclusion of the public contract, provided that the total value of all public contracts for the procurement of additional quantities of goods does not exceed 50 percent of the price of the public contract awarded following a competitive procurement procedure",
     "archive": false,
     "accelerated": [
       true,
@@ -167,6 +181,8 @@
   "gasExchangeTrading": {
     "title": "Здійснення закупівлі природного газу суб’єктами ринку природного газу, визначеними Законом України \"Про ринок природного газу\", на товарних біржах, діяльність яких регулюється законом, що визначає правові умови створення та функціонування (діяльності) товарних бірж, та які відповідають вимогам Кодексу газотранспортної системи",
     "title_en": "Procurement of natural gas by natural gas market entities, as defined by the Law of Ukraine \"On the Natural Gas Market\", on commodity exchanges regulated by the law governing the establishment and operation of commodity exchanges, which meet the requirements of the Gas Transmission System Code",
+    "description": "Здійснення закупівлі природного газу суб’єктами ринку природного газу, визначеними Законом України \"Про ринок природного газу\", на товарних біржах, діяльність яких регулюється законом, що визначає правові умови створення та функціонування (діяльності) товарних бірж, та які відповідають вимогам Кодексу газотранспортної системи",
+    "description_en": "Procurement of natural gas by natural gas market entities, as defined by the Law of Ukraine \"On the Natural Gas Market\", on commodity exchanges regulated by the law governing the establishment and operation of commodity exchanges, which meet the requirements of the Gas Transmission System Code",
     "archive": false,
     "accelerated": [
       false
@@ -190,6 +206,8 @@
   "supplierUnderLiquidation": {
     "title": "Закупівля товару (товарів) або послуги (послуг) здійснюється на особливо вигідних умовах, документально підтверджених замовником, зокрема за результатами аналізу ринку, у постачальника або надавача послуг, щодо якого розпочато ліквідацію, або у ліквідаторів у межах процедури банкрутства відповідно до угоди з кредиторами",
     "title_en": "Procurement of goods or services is carried out on especially advantageous terms, documented by the procuring entity, in particular based on market analysis results, from a supplier or service provider undergoing liquidation, or from liquidators within bankruptcy procedure in accordance with an agreement with creditors",
+    "description": "Закупівля товару (товарів) або послуги (послуг) здійснюється на особливо вигідних умовах, документально підтверджених замовником, зокрема за результатами аналізу ринку, у постачальника або надавача послуг, щодо якого розпочато ліквідацію, або у ліквідаторів у межах процедури банкрутства відповідно до угоди з кредиторами",
+    "description_en": "Procurement of goods or services is carried out on especially advantageous terms, documented by the procuring entity, in particular based on market analysis results, from a supplier or service provider undergoing liquidation, or from liquidators within bankruptcy procedure in accordance with an agreement with creditors",
     "archive": false,
     "accelerated": [
       true,
@@ -213,7 +231,9 @@
   },
   "contestWinner": {
     "title": "Закупівля послуги (послуг) здійснюється за результатами конкурсу проектів, проведеного згідно із цим Законом, у переможця або одного з переможців конкурсу проектів згідно з умовами, передбаченими конкурсною документацією.",
-    "title_en": "Procurement of a service is carried out based on the results of a project competition held in accordance with this Law, from the winner or one of the winners of the project competition, in accordance with the conditions specified in the competition documentation",
+    "title_en": "The procurement of the service(s) follows a design contest organised in accordance with this Law and is carried out from the winner or one of the winners of the design contest, under the conditions set out in the contest documents.",
+    "description": "Закупівля послуги (послуг) здійснюється за результатами конкурсу проектів, проведеного згідно із цим Законом, у переможця або одного з переможців конкурсу проектів згідно з умовами, передбаченими конкурсною документацією. За наявності кількох переможців конкурсу проектів до участі в переговорній процедурі без попередньої публікації запрошуються всі переможці конкурсу проектів",
+    "description_en": "The procurement of the service(s) follows a design contest organised in accordance with this Law and is carried out from the winner or one of the winners of the design contest, under the conditions set out in the contest documents. Where there are several winners of the design contest, all of them shall be invited to participate in the negotiated procedure without prior publication",
     "archive": false,
     "accelerated": [
       false
@@ -236,7 +256,9 @@
   },
   "additionalConstruction": {
     "title": "Після укладення публічного договору у замовника виникла необхідність у закупівлі нових робіт чи послуги (послуг), що полягають у повторюванні аналогічних робіт чи послуги (послуг), у того самого виконавця робіт / надавача послуги (послуг), за умови що такі роботи чи послуга (послуги) відповідають основному проекту, згідно з яким було укладено початковий публічний договір згідно з процедурою закупівлі, визначеною статтею 16 цього Закону.",
-    "title_en": "After conclusion of a public contract, the procuring entity has a need to procure new works or services consisting of the repetition of similar works or services from the same contractor/service provider, provided such works or services conform to the underlying project under which the initial public contract was concluded in accordance with the procurement procedure specified in Article 16 of this Law",
+    "title_en": "After the conclusion of a public contract, the contracting authority needs to procure new works or services consisting in the repetition of similar works or services from the same contractor or service provider, provided that such works or services are in conformity with the basic project for which the initial public contract was awarded under the procurement procedure laid down in Article 16 of this Law.",
+    "description": "Якщо після укладення публічного договору у замовника виникла необхідність у закупівлі нових робіт чи послуги (послуг), що полягають у повторюванні аналогічних робіт чи послуги (послуг), у того самого виконавця робіт / надавача послуги (послуг), за умови що такі роботи чи послуга (послуги) відповідають основному проекту, згідно з яким було укладено початковий публічний договір згідно з процедурою закупівлі, визначеною статтею 16 цього Закону. Основний проект повинен визначати масштаб можливих додаткових робіт чи послуги (послуг), а також умови, на яких вони будуть виконуватися / надаватися. Інформація про можливість проведення переговорної процедури без попередньої публікації на підставі цього пункту повинна бути доступна з моменту оголошення конкурентної процедури закупівлі згідно з основним проектом, а очікувана вартість додаткових робіт чи послуги (послуг) повинна бути врахована замовником під час оголошення зазначеної конкурентної процедури закупівлі з урахуванням вартісних меж, визначених частиною сьомою статті 3 цього Закону. Зазначену процедуру можна застосовувати лише протягом трьох років після укладення початкового публічного договору, за умови що загальна вартість додаткових робіт чи послуги (послуг) не перевищує 50 відсотків ціни початкового публічного договору, укладеного за результатами проведення конкурентної процедури закупівлі",
+    "description_en": "After the conclusion of a public contract, the contracting authority needs to procure new works or services consisting in the repetition of similar works or services from the same contractor or service provider, provided that such works or services are in conformity with the basic project for which the initial public contract was awarded under the procurement procedure laid down in Article 16 of this Law. The basic project must indicate the extent of possible additional works or services and the conditions under which they will be performed or provided. Information on the possibility of using the negotiated procedure without prior publication under this point must be made available from the time the competitive procurement procedure under the basic project is announced, and the contracting authority must take the estimated value of the additional works or services into account when announcing that competitive procurement procedure, having regard to the value thresholds set out in part seven of Article 3 of this Law. This procedure may be used only within three years after the conclusion of the initial public contract, provided that the total value of the additional works or services does not exceed 50 percent of the price of the initial public contract awarded following a competitive procurement procedure",
     "archive": false,
     "accelerated": [
       true,
@@ -260,7 +282,9 @@
   },
   "managedAccessMedicines": {
     "title": "Якщо предметом закупівлі є оригінальні (інноваційні) лікарські засоби, що підлягають закупівлі за договорами керованого доступу, що укладаються відповідно до закону центральним органом виконавчої влади, що забезпечує формування та реалізує державну політику у сфері охорони здоров’я, або за його дорученням особою, уповноваженою на здійснення закупівель у сфері охорони здоров’я, з власником реєстраційного посвідчення на оригінальний (інноваційний) лікарський засіб або уповноваженим ним представником.",
-    "title_en": "Where the subject of procurement is an original (innovative) medicinal product subject to procurement under managed-access agreements concluded, in accordance with the law, by the central executive body responsible for health-care policy (or, on its instruction, a person authorised to conduct health-sector procurement) with the holder of the marketing authorisation for the original (innovative) medicinal product or its authorised representative",
+    "title_en": "Where the subject matter of the procurement is original (innovative) medicinal products to be procured under managed entry agreements concluded in accordance with the law by the central executive body that ensures the formulation and implements state policy in the field of healthcare, or, on its instruction, by the entity authorised to carry out procurement in the field of healthcare, with the marketing authorisation holder of the original (innovative) medicinal product or its authorised representative.",
+    "description": "Якщо предметом закупівлі є оригінальні (інноваційні) лікарські засоби, що підлягають закупівлі за договорами керованого доступу, що укладаються відповідно до закону центральним органом виконавчої влади, що забезпечує формування та реалізує державну політику у сфері охорони здоров’я, або за його дорученням особою, уповноваженою на здійснення закупівель у сфері охорони здоров’я, з власником реєстраційного посвідчення на оригінальний (інноваційний) лікарський засіб або уповноваженим ним представником. Замовник може не зазначати інформацію про ціну пропозиції переможця / ціну договору про закупівлю (у тому числі ціну за одиницю та порядок оплати) під час опублікування в електронній системі закупівель повідомлення про намір укласти договір про закупівлю, договору про закупівлю, що укладається за результатами переговорної процедури закупівлі на підставах, передбачених цим пунктом, звіту про результати проведення закупівлі з використанням електронної системи закупівель, звіту про виконання договору про закупівлю, повідомлення про внесення змін до договору про закупівлю",
+    "description_en": "Where the subject matter of the procurement is original (innovative) medicinal products to be procured under managed entry agreements concluded in accordance with the law by the central executive body that ensures the formulation and implements state policy in the field of healthcare, or, on its instruction, by the entity authorised to carry out procurement in the field of healthcare, with the marketing authorisation holder of the original (innovative) medicinal product or its authorised representative. The contracting authority may omit information on the price of the successful tender / the price of the procurement contract (including the unit price and payment procedure) when publishing in the electronic procurement system the notice of intention to conclude a procurement contract, the procurement contract concluded following a negotiated procurement procedure on the grounds provided for in this point, the report on the results of the procurement conducted using the electronic procurement system, the report on the performance of the procurement contract, and the notice of amendments to the procurement contract",
     "archive": false,
     "accelerated": [
       false
@@ -283,7 +307,9 @@
   },
   "timberExchangeTrading": {
     "title": "Здійснення закупівлі лісоматеріалів необроблених та/або деревини паливної замовниками на товарних біржах, діяльність яких регулюється законом, що визначає правові умови створення та функціонування (діяльності) товарних бірж, та які відповідають встановленим Національною комісією з цінних паперів та фондового ринку вимогам",
-    "title_en": "Procurement of unprocessed timber and/or fuel wood by procuring entities on commodity exchanges regulated by the law governing the establishment and operation of commodity exchanges, meeting the requirements established by the National Securities and Stock Market Commission",
+    "title_en": "Procurement of unprocessed timber and/or fuel wood by contracting authorities on commodity exchanges whose activities are governed by the law defining the legal conditions for the establishment and operation of commodity exchanges, and which meet the requirements established by the National Securities and Stock Market Commission",
+    "description": "Здійснення закупівлі лісоматеріалів необроблених та/або деревини паливної замовниками на товарних біржах, діяльність яких регулюється законом, що визначає правові умови створення та функціонування (діяльності) товарних бірж, та які відповідають встановленим Національною комісією з цінних паперів та фондового ринку вимогам",
+    "description_en": "Procurement of unprocessed timber and/or fuel wood by contracting authorities on commodity exchanges whose activities are governed by the law defining the legal conditions for the establishment and operation of commodity exchanges, and which meet the requirements established by the National Securities and Stock Market Commission",
     "archive": false,
     "accelerated": [
       false
