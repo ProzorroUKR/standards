@@ -1,5 +1,6 @@
 {
   "openTendering": {
+    "dictionary": "rejection_reasons_4888.json",
     "codes": [
       "REJECTION.EXCLUSION.REQUIREMENTS_MISMATCH",
       "REJECTION.SELECTION.REQUIREMENTS_MISMATCH",
@@ -29,6 +30,7 @@
     ]
   },
   "restrictedTendering": {
+    "dictionary": "rejection_reasons_4888.json",
     "stage1": {
       "codes": [
         "REJECTION.SELECTION.QUALIFICATION_CRITERIA_MISMATCH_RT",
@@ -66,6 +68,7 @@
     }
   },
   "competitiveDialogue": {
+    "dictionary": "rejection_reasons_4888.json",
     "stage1": {
       "codes": [
         "REJECTION.SELECTION.QUALIFICATION_CRITERIA_MISMATCH_CD",
@@ -98,6 +101,7 @@
     }
   },
   "competitiveNegotiation": {
+    "dictionary": "rejection_reasons_4888.json",
     "stage1": {
       "codes": [
         "REJECTION.SELECTION.QUALIFICATION_CRITERIA_MISMATCH_CN",
@@ -130,6 +134,7 @@
     }
   },
   "innovationPartnership": {
+    "dictionary": "rejection_reasons_4888.json",
     "stage1": {
       "codes": [
         "REJECTION.SELECTION.QUALIFICATION_CRITERIA_MISMATCH_IP",
@@ -162,6 +167,7 @@
     }
   },
   "dynamicPurchasingSystem": {
+    "dictionary": "rejection_reasons_4888.json",
     "codes": [
       "REJECTION.SELECTION.CRITERIA_MISMATCH",
       "REJECTION.OTHER.INVALID_CONFIDENTIAL_INFORMATION",
@@ -173,6 +179,7 @@
     ]
   },
   "electronicCatalogue": {
+    "dictionary": "rejection_reasons_4888.json",
     "codes": [
       "REJECTION.SELECTION.CRITERIA_MISMATCH",
       "REJECTION.OTHER.INVALID_CONFIDENTIAL_INFORMATION",
@@ -184,6 +191,7 @@
     ]
   },
   "competitiveOrdering": {
+    "dictionary": "rejection_reasons_4888.json",
     "codes": [
       "REJECTION.EXCLUSION.SANCTIONED_STATE_TIES_CO",
       "REJECTION.OTHER.MULTIPLE_PROPOSALS_CO",
@@ -201,6 +209,7 @@
     ]
   },
   "priceQuotation": {
+    "dictionary": "rejection_reasons_4888.json",
     "codes": [
       "REJECTION.EXCLUSION.SANCTIONED_STATE_TIES_PQ",
       "REJECTION.OTHER.MULTIPLE_PROPOSALS_PQ",
@@ -217,5 +226,73 @@
       "REJECTION.OTHER.MISSING_LOCALIZED_GOOD_INFO",
       "REJECTION.OTHER.INVALID_MANUFACTURER_DOCS"
     ]
+  },
+  "requestForProposal": {
+    "dictionary": "rejection_reasons_RFP.json",
+    "codes": [
+      "REJECTION.SELECTION.REQUIREMENTS_MISMATCH",
+      "REJECTION.EXCLUSION.REQUIREMENTS_MISMATCH",
+      "REJECTION.OTHER.TENDER_DOCUMENTATION_MISMATCH",
+      "REJECTION.OTHER.MISSING_BID_GUARANTEE",
+      "REJECTION.OTHER.TECHNICAL_SPECIFICATION_MISMATCH",
+      "REJECTION.OTHER.ORGANIZER_RULES",
+      "REJECTION.OTHER.REFUSAL_TO_SIGN_CONTRACT",
+      "REJECTION.OTHER.ORGANIZER_RULES_WINNER"
+    ]
+  },
+  "simpleAsset": {
+    "dictionary": "rejection_reasons_772.ARMA.simple.json",
+    "codes": [
+      "REJECTION.ARMA.NO_PROVED_EXPERIENCE",
+      "REJECTION.ARMA.RELATED_TO_ARRESTED_ASSET_OWNER",
+      "REJECTION.ARMA.BENEFICIARY_FROM_AGGRESSOR_STATE",
+      "REJECTION.ARMA.REGISTERED_IN_AGGRESSOR_STATE",
+      "REJECTION.ARMA.SHARE_IN_AGGRESSOR_STATE",
+      "REJECTION.ARMA.UKRAINE_SANCTIONS",
+      "REJECTION.ARMA.INTERNATIONAL_SANCTIONS",
+      "REJECTION.ARMA.TERRORIST_LIST",
+      "REJECTION.ARMA.CORRUPTION_OFFENSE",
+      "REJECTION.ARMA.ANTICOMPETITIVE_ACTIONS",
+      "REJECTION.ARMA.TAX_DEBTS",
+      "REJECTION.ARMA.BANKRUPTCY",
+      "REJECTION.ARMA.DOES_NOT_SUBMIT_DOCS",
+      "REJECTION.ARMA.DOES_NOT_MEET_REQUIREMENTS",
+      "REJECTION.ARMA.ABNORMALLY_LOW_PRICE_UNJUSTIFIED",
+      "REJECTION.ARMA.WRITTEN_REFUSAL_TO_SIGN",
+      "REJECTION.ARMA.NO_CONTRACT_SIGN",
+      "REJECTION.ARMA.NO_BUSINESS_ENTITY_STATUS",
+      "REJECTION.ARMA.DISQUALIFICATION_GROUNDS",
+      "REJECTION.ARMA.REFUSAL_TO_CONTINUE_AUCTION"
+    ]
+  },
+  "complexAsset": {
+    "dictionary": "rejection_reasons_772.ARMA.complex.json",
+    "codes": [
+      "REJECTION.ARMA.NO_PROVED_EXPERIENCE",
+      "REJECTION.ARMA.RELATED_TO_ARRESTED_ASSET_OWNER",
+      "REJECTION.ARMA.BENEFICIARY_FROM_AGGRESSOR_STATE",
+      "REJECTION.ARMA.REGISTERED_IN_AGGRESSOR_STATE",
+      "REJECTION.ARMA.SHARE_IN_AGGRESSOR_STATE",
+      "REJECTION.ARMA.UKRAINE_SANCTIONS",
+      "REJECTION.ARMA.INTERNATIONAL_SANCTIONS",
+      "REJECTION.ARMA.TERRORIST_LIST",
+      "REJECTION.ARMA.CORRUPTION_OFFENSE",
+      "REJECTION.ARMA.ANTICOMPETITIVE_ACTIONS",
+      "REJECTION.ARMA.TAX_DEBTS",
+      "REJECTION.ARMA.BANKRUPTCY",
+      "REJECTION.ARMA.DOES_NOT_MEET_REQUIREMENTS",
+      "REJECTION.ARMA.ABNORMALLY_LOW_PRICE_UNJUSTIFIED",
+      "REJECTION.ARMA.WRITTEN_REFUSAL_TO_SIGN",
+      "REJECTION.ARMA.NO_CONTRACT_SIGN",
+      "REJECTION.ARMA.NO_BUSINESS_ENTITY_STATUS",
+      "REJECTION.ARMA.DISQUALIFICATION_GROUNDS",
+      "REJECTION.ARMA.COMPETITION_OR_DEPENDENCE",
+      "REJECTION.ARMA.24_HOURS",
+      "REJECTION.ARMA.FALSE_INFORMATION"
+    ]
+  },
+  "internationalFinancialInstitutions": {
+    "dictionary": null,
+    "codes": []
   }
 }
