@@ -1,14 +1,14 @@
 {
   "planning": {
-    "title_en": "Planning of tender and publication of information on its conduct",
-    "title_uk": "Планування закупівлі та оприлюднення інформації про її проведення"
+    "title_en": "Planning and publication of information",
+    "title": "Планування та оприлюднення інформації"
   },
   "awarding": {
-    "title_en": "Disclosure of tender offers, their consideration and evaluation",
-    "title_uk": "Розкриття тендерних пропозицій, їх розгляд та оцінка"
+    "title_en": "Opening, consideration and evaluation",
+    "title": "Розкриття, розгляд та оцінка"
   },
   "contracting": {
-    "title_en": "Conclusion and completion of a tender contract",
-    "title_uk": "Укладання та виконання договору про закупівлю (прийняття рішення про відміну торгів)"
+    "title_en": "Conclusion and performance of the contract",
+    "title": "Укладання та виконання договору"
   }
 }
