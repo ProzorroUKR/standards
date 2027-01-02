@@ -2911,7 +2911,7 @@
     "programType": 1,
     "code": "1201380",
     "level": 3,
-    "isactive": 1,
+    "isactive": 0,
     "outputbase": null,
     "parentCode": "1201000",
     "actyvPr": 0,
